@@ -1,0 +1,1273 @@
+Welcome to the protopolitics wiki!
+
+
+'''Projeto Fase II: 2017 - Pesquisa de Pós Doutorado
+'''
+
+'''Laboratórios Cidadãos: arranjos sociotécnicos e produção do comum'''
+
+Pesquisa de Pós-Doutorado no IBICT – Instituto Brasileiro de Informação em Ciência e Tecnologia, no LIINC – Laboratório Interdisciplinar sobre Informação e Conhecimento, sob supervisão da Profa. Dra. Sarita Albagli – http://www.liinc.ibict.br ; com período de pós-doutorado no CSIC – Consejo Superior de Investigaciones Científicas de Madrid, sob supervisão do Prof.Dr. Antonio Lafuente, com apoio da CAPES.
+
+*Diário Madrid: https://pimentalab.milharal.org/category/diario-madrid/
+
+*Site âncora: https://pimentalab.milharal.org
+
+*Fotografia: http://henriqueparra.net/photo/?p=1535
+
+*Twitter: https://twitter.com/henrique_parra
+
+*Links coleção: https://links.fluxo.info/bookmarks/polart
+
+*Apoio para o pós-doutorado internacional: CAPES n. 88881.119261/2016-01
+
+
+Fase anterior: [[Projeto de Pesquisa - Fase 1: 2015 e 2016]]
+
+Relatório de Atividades [[Krono-Madrid]]
+
+
+==Introdução==
+
+O projeto de pesquisa tem como objetivo geral analisar, compreender, sistematizar e publicizar, um conjunto de experiências denominadas de laboratorios cidadãos, desenvolvidas entre pesquisadores acadêmicos, ativistas, artistas e segmentos da sociedade civil, que mediante novos regimes de produção de conhecimentos e de formas alternativas de organização, objetivam fomentar uma cultura de inovação social para atuar sobre problemas e questões sociais específicas.
+
+O objetivo científico é analisar as configurações sociais das iniciativas aí realizadas em quadro dimensões, identificadas como eixos teóricos/metodológicos por Antonio Lafuente em sua apresentação do Laboratorio del Procomún (2008): protocolos, infraestrutura, comunidade, commons. Cada uma dessas dimensões interroga, como descreveremos adiante, problemas atuais na fronteira interdisciplinar dos estudos sociais em ciência e tecnologia com a teoria política. Mais precisamente, iremos focalizar os problemas relativos à mediação técnica (LATOUR, 1994), para compreender os mecanismos (sociais e tecnológicos) adotados com vistas a tornar durável (formas de reprodução e propagação social) certos princípios ético-políticos inscritos, traduzidos e atualizados através dos protocolos, das tecnologias (sociais, simbólicas e materiais) e dos modos de associação/organização promovidos por essas práticas.
+
+===Hipóteses e problemas de partida===
+
+A diversidade de experiências que encontramos reunidas sob os laboratórios cidadãos materializam algumas relações que desejamos explorar.
+
+Seguimos a hipótese de que o surgimento dos laboratórios cidadãos é parte de um ecossistema mais amplo de experimentação social, promovida por coletivos de ativistas, hackers, movimentos sociais, comunidades de práticas, pesquisadores e cientistas, que passam a promover práticas de intervenção e pesquisa social que partilham de alguns princípios e práticas comuns.
+
+Haveria aí uma confluência entre a experimentação de novas formas de ação e organização política que se encontram com novos modos de produção de conhecimentos (colaboração, ciencia aberta e cidadã). Em suma, a produção simultânea de novos modos de conhecer (dimensão ético-epistemológica) e de fazer política. A chamada "produção do comum" (em suas diferentes acepções) seria a expressão mais evidente a conectar ambas dimensões, cognitiva/epistemológica e política.
+
+Uma característica empírica da conexão entre essas dimensões manifesta-se na prática da experimentação e prototipagem. Os laboratórios cidadãos são espaços de investigação em que certos modos de conhecer fazendo tem lugar, baseados também em regimes de produção aberta e colaborativa. Do ponto de vista da prática política, há um novo vocabulário e novas práticas que passam a desenhar suas formas de ação, deslocando-se práticas prioritariamente discursivas para ações mais pragmáticas e experimentais. Em detrimento do foco ideológico há um maior investimento nas realização de ações tentativas. Formulações em torno de hipótese, a realização de ações que se pensam como processos de investigação, a análise reflexiva para repensar as ações coletivas são alguns exemplos dessas características.
+
+Uma segunda característica que exploramos é a percepção de que a produção do comum, tanto na dimensão cognitiva quanto política, apoia-se numa outra ontologia de atores e sua agência: o saber que se almeja produzir/conhecer é um saber comum (produzido entre todos e também da vida comum); a ação política constrói-se através da produção de um mundo comum-partilhado. Em ambos os casos, a agência não está baseada em atores pre-constituídos (sujeitos-individuos), por isso, a importância de uma dimensão "transindividual" (individual e coletiva).
+
+*conhecimento dos amadores => experts em experiência => saber singular que produz o saber comum?
+
+*política do cotidiano => mundo comum => transinvidual.
+
+Problema teórico: Comum e a política do transindividual.
+
+Onde o comum está ameaçado, constituí-se um laboratório cidadão em torno dele, dando-lhe "existência" e cuidando de sua manutenção.
+
+A produção do comum como política que não pretende ser majoritária. É outro modo de partilha do sensível. O comum invoca sempre o "entre", o que está em relação. Neste sentido, ele seria sempre um devir-minoritário? O problema: como garantir então a sua existência contra as forças de codificação, captura, fechamento? Quais seriam suas instituições, infraestruturas, codigos e tecnologias?
+
+A constituição de laboratórios cidadãos na perspectiva da ecologia de práticas (Stengers), expressão de uma mesopolítica, pensamento-prática pelo milieu.
+
+==Contexto e Motivações==
+
+A busca por modelos alternativos de produção de conhecimento e de novas formas de mediação política é um problema partilhado por muitas instituições de pesquisa, universidades e organizações políticas (estatais e da sociedade civil) preocupadas com a crescente instabilidade dos seus mecanismos de representação, produção e legitimidade dos saberes e poderes instituídos.
+
+Este projeto de pós-doutorado surge como o desdobramento dos trabalhos realizados nos últimos anos em duas linhas complementares de pesquisa e que agora convergem para o mesmo objeto. O desenho deste plano de trabalho responde, portanto, às exigências de aprofundamento científico provocadas pelos problemas encontrados neste percurso e que, no objeto empírico aqui selecionado, manifestam-se de maneira prototípica: as tensões entre os regimes de saber-poder emergentes e sua relação com as configurações e mediações técnicas da vida contemporânea.
+
+Descreveremos, primeiramente, dois eixos de questões que delimitam os problemas investigados por este projeto (os objetivos específicos serão descritos no próximo item). 
+
+Numa linha de pesquisa investigamos o campo da ciência aberta e da ciência cidadã, termos que designam um conjunto diverso de práticas colaborativas na produção e acesso ao conhecimento, com formas heterogêneas de participação de diferentes atores sociais nas diversas etapas da produção científica. Para além das experiêncas de acesso aberto (open acess), debate mais restrito à esfera da circulação do conhecimento científico produzido, investiga-se as formas híbridas de interação entre pesquisadores/cientistas profissionais e não-profissionais, com modulações nos graus de participação, nas fases de elaboração da pesquisa, execução, análise e apropriação dos conhecimentos produzidos  (PARRA, 2015; LAFUENTE, 2015). Observa-se a emergência de novos atores cognitivos - comunidades epistêmicas e comunidades de práticas  (AKRICH, 2010) - que passam a disputar os regimes de autoridade dos saberes, oscilando entre a complementariedade e o antagonismo radical face aos conhecimentos instituídos (LAFUENTE, 2010, 2011, 2013; CALLON, M & RABEHARISOA, 2003).
+
+Nesta perspectiva, as experiências confrontam-se com novos problemas relativos às formas de reconhecimento e validação dos conhecimentos, questões epistêmicas e metodológicas, mudanças nas formas de legitimidade e reputação dos atores envolvidos, e também novos problemas relativos à economia política da informação e aos regimes de propriedade intelectual, em parte traduzidos em novas disputas sobre as tendências de comunalização do conhecimento (commons) versus as dinâmicas de “cercamento” e privatização (ALBAGLI & MACIEL, 2012; BOYLE, 2010; MOULIER-BOUTANG, 2007). Nesta perspectiva pode-se explorar as metamorfoses no ecossistema (social e tecnológico) de produção e circulação dos conhecimentos, investigando-se os efeitos da abertura (na produção e acesso de informações) e colaboração (na interação entre diferentes atores) diante das forças de fechamento e apropriação exclusiva.
+
+Numa direção complementar, investigamos aspectos relativos às novas formas de controle e vigilância que se desenvolvem como parte constitutiva deste mesmo processo de crescente produção de informações, graças à informatização e convergência das tecnologias digitais em diversas esferas da vida social (PARRA, 2016). Trata-se do “outro lado da moeda” dos efeitos da abertura, gestando novas formas de governo e modos de subjetivação (ROUVROY, 2014). Tal problematização emerge a luz de iniciativas promovidas por grupos e movimentos vinculados ao ciberativismo e ativismo informacional, em formas renovadas de participação cidadã através das redes digitais, gestão pública baseadas em mecanismos de interação entre cidadãos e governos. Cidadania 2.0, ciberdemocracia, democracia digital são algumas das denominações utilizadas para descrever experiências neste campo (PARRA, 2015).
+
+Nesta perspectiva, interessa-nos focalizar iniciativas com perfil tecnoativista, onde a relação entre tecnologia e política é problematizada de forma imanente, reconhecendo dinâmicas de tradução e mediação não dicotômica nos arranjos sociotécnicos  (KELTY, 2008; LATOUR, 1998; WINNER, 1986). No plano teórico, tais iniciativas contribuem para uma reflexão aguda sobre a emergência de formas de modulação da existência e da subjetividade através do controle infinitesimal da vida tecnicamente mediada e, no plano social, o desenvolvimento da sociedade de controle (DELEUZE, 2007), ao poder protocolar (GALLOWAY, 2004) e à governamentalidade algorítmica (ROUVROY, 2014) como expressões contemporâneas das formas de governo e suas técnicas de exercício do poder.
+
+O projeto atual de investigação surge, portanto, com os problemas encontrados na confluência e na atualidade entre os estudos sociais em ciência e tecnologia e a sociologia política. Tanto nas comunidades epistêmicas de cientistas amadores, como nas comunidades de hackers e tecnoativistas investigadas, observamos um repertório de práticas, valores e arranjos sociotécnicos que partilham de elementos similares, produzindo uma gramática comum. O percurso de investigação atual focaliza nossa atenção para um objeto (teórico e empírico) onde investigaremos certa configuração presente na interpretação dos artefatos técnicos, nos modos de organização social, nos princípios ético-políticos e nos protocolos produzidos nas ações do Laboratorio del Procomún.
+
+==Objetivos e delimitação do problema teórico e empírico==
+
+===Objetivos específicos===
+
+Investigar o fenômeno sob quatro eixos de análise: protocolos; infraestrurura; comunidade; commons.
+Problematizar os limites atuais da teoria sobre os efeitos da mediação técnica na vida social sob os seguintes aspectos: modos de ação e reprodução social (agenciamentos, protocolos e condições infraestruturais); produção e gestão do commons (comunidade política e conhecimento).
+
+Questões geradoras:
+*Como podemos fomentar experiências de produção de conhecimento situado (HARAWAY, 1995) e aplicado que sejam mais solidárias, emancipatórias, críticas, sustentáveis e recursivas? Quais os novos protocolos (LATOUR, 2004) necessários?
+*Experiências onde o conhecimento e a prática política não estejam orientadas por uma relação dicotômica e de subordinação entre sujeitos e objetos, natureza e cultura, técnica e política (LATOUR, 1998), e cujo resultado aponte para novas formas de produção do comum? Quais os sentidos em jogo sobre o commons (LAFUENTE, 2015; LAVAL, C. & DARDOT, 2015; HARDT & NEGRI, 2009; OSTROM & HESS, 2007)?
+*Como tornar durável os modos de ação, valores e cultura que desejamos propagar? Quais instituições, infraestruturas, tecnologias e códigos? Tecnologia como a sociedade tornada durável (LATOUR)? Recursividade (KELTY) e Resiliência? Ecologias de Práticas, tecnologias sociais de pertencimento? (STENGERS; MASSUMI);
+*Se tais condições são uma virtualidade, um estado de potência não realizada, o que podemos aprender através de experiências cuja prática e episteme sejam colocar em movimento essas tensões? Como essas experiências contribuem para tornar visíveis problemas complexos relativos às mutações da relação saber-poder e aos efeitos da mediação técnica na vida social? Quais são seus limites?
+
+===Delimitação do objeto teórico e empírico===
+
+A escolha pelo Laboratorio del Procomún como objeto empírico de investigação apoia-se na gênese do MediaLab Prado, que resulta de uma convergência prática entre diferentes experiências e coletivos envolvidos em práticas de ciência cidadã, tecnoativismo, arte e mobilização social. No website do MediaLab encontramos a seguinte descrição dos seus objetivos:
+
+*To enable an open platform that invites and allows users to configure, alter and modify research and production processes.
+*To sustain an active community of users with the development of these collaborative projects.
+*To offer multiple forms of participation that allow people with different profiles (artistic, scientific, technique), levels of specialization (experts and beginners) and degrees of implication, to collaborate.
+
+O Laboratorio del Procomún (LAFUENTE, 2008), mais especificamente, é uma iniciativa que visa fomentar novas práticas de pesquisa colaborativa orientadas à inovação, promoção e defesa do procomún (commons). Ele abriga os laboratorios ciudadanos, caracterizados por uma metodologia própria, com protocolos, tecnologias e arranjos materiais cujo objetivo é estabelecer um ambiente favorável à criação de protótipos de soluções inovadoras para problemas sociais específicos.
+
+Mas sob que condições pode a inovação acontecer? É possível fomentar a criação de comunidades autogeridas? Quais as condições (materiais e simbólicas) e quais os problemas que devem ser aí enfrentados? Não haveria aí um contradição insuperável entre a possibilidade de “programar”, arquitetar, prototipar os modos de ação e organização social, e a própria exigência de permanente abertura ao inesperado? Como evitar os riscos de sobrecodificação? Quais os desafios teóricos e políticos emergentes face às novas possibilidades de captura da participação social convertida em nova forma de governo (condução) da vida política, ou como enfrentar as novas formas de exploração do trabalho  e de expropriação dos conhecimentos socialmente produzidos no contexto de expansão do capitalismo cognitivo, das tendências de modulação existencial e das formas renovadas de sujeição social?
+
+Para examinar essas questões seguiremos, inicialmente, uma descrição proposta por Antonio Lafuente em Laboratorios Sin Muros (2008). O autor realiza uma descrição da experiência do Laboratório del Procomún, indicando 4 dimensões de análise: protocolos, infraestruturas, comunidades e o comum. A essas quatro dimensões, incluímos outras que, em nossa pesquisa também se revelaram como eixos estruturantes dos laboratórios.
+
+PS: no momento de execução do nosso projeto, compreendemos que o Laboratório del Procomún deixa de existir como um projeto específico no interior do Medialab-Prado para se tornar uma espécie de meta-laboratório, o qual passa a fornecer a arquitetura conceitual, metodológica e organizacional para 
+os demais laboratórios cidadãos que passam então a se desenvolver no interior do Medialab na forma de editais públicos para seleção de projetos e também em projetos específicos ali executados.
+
+==Laboratórios Cidadãos: descrição inicial==
+
+Transcrevo abaixo, a partir de uma entrevista com Antonio Lafuente realizada para a Revista FAPESP sobre os Laboratórios Cidadãos (ainda não publicada-CITAR): 
+
+"Un Laboratorio ciudadano es un espacio de producción abierta de conocimiento. Es un lugar  capaz de dar acogida a un colectivo heterogéneo de actores que intentan dar forma a un anhelo social. Es un lugar entonces donde nos obligamos a identificar una problemática, documentarla, aislar sus características más notables, contrastar los distintos puntos de vista, explorar las diferentes formas de abordaje, extraer conclusiones y comunicar los hallazgos, dudas y fracasos. Quienes lo integran se autoconfiguran como una comunidad de aprendizaje abierta a toda la variedad de actores y a toda la pluralidad de puntos de vista. Así que su primera tarea es encontrar un lenguaje común, es decir un espacio que haga posible la conversación sin que nadie imponga su punto de vista y sin que nadie tenga el poder de clausurar un tema porque considera que ya se discutió lo suficiente.
+
+Un laboratorio ciudadano es entonces un espacio para aprender a vivir juntos: una incubadora de comunidades. Un Laboratorio ciudadano es el espacio por antonomasia para la política experimental, pues dando siendo hospitalario con las minorías y tratándolas como sensores de alerta temprana e problemas por venir estaríamos encontrando respuestas situadas e inclusivas para asuntos todavía incipientes y quizás en futuro mas frecuentes, generales o agudos. Es un laboratorio porque apuesta por la cultura experimental, el contraste de puntos de vista, las prácticas abiertas y la comunicación pública. Y es ciudadano porque confía en la inteligencia colectiva y otorga la mayor dignidad cognitiva a lo experiencial, lo que es tanto como decir que en un laboratorio ciudadano nunca se escindirá el mundo entre los que saben y los que no saben.
+
+Las prácticas del laboratorio ciudadano son entre todos y, en consecuencia, se da forma a los bienes comunes. A mi me gusta especular con la idea de que siempre que hay un bien común se necesita un laboratorio para sostenerlo y que es sostenido por él. ¿Cómo podría sobrevivir el procomún entre imperios, autoritarismos, neoliberalismos y demás circunstancias hostiles si no fuera porque la comunidad que lo sostiene (y es sostenida por el bien!) no diera pruebas constantes de saber adaptarse y de interpretar correctamente los signos externos? Crear y sostener un bien común reclama mucho conocimiento y mucha capacidad de análisis o, en otras palabras, un laboratorio ciudadano plenamente operativo. Ahora bien, plenamente operativo no quiere decir que necesite de un edificio, un jefe, un reglamente estricto o una maquinaria sofisticada.  Ni siquiera, como es lo ordinario, sabe que es un laboratorio ciudadano, ni falta que le hace. Lo que importa es que se dote de una pequeña infraestructura capaz de dar forma a su voluntad de querer (sobre)vivir, que le ayude a convertir las protestas en propuestas, lo experiencial en conocimiento contrastado y las pequeñas infraestructuras en garantes de su derecho a la diferencia.
+
+¿Hay ejemplos? Muchísimos y por todas partes. Dime un bien común y te mostraré un Laboratorio ciudadano! Pero también vale la ecuación inversa: dame un laboratorio ciudadano y construiré un bien común.  Los grupos de AA, quizás sin saberlo, serían un laboratorio ciudadano que estarían alumbrando una distinta manera de relacionarnos con el cuerpo, un  cuerpo del que se habla con distintos términos y que evoca diferentes experiencias: un cuerpo común.  En Madrid, como en otras muchas ciudades del mundo abundan los huertos urbanos, muchas veces nacidos en espacio okupados y más tarde legalizados. ¿Qué esta pasando, qué significa todo esto? Para mi son Laboratorios ciudadanos donde se está experimentando con otras formas de habitar la ciudad, distintos modos de conectarnos entre nosotros que no estén mediados(o determinados) por el consumo, el valor o la utilidad. Estamos, entre todos, dándole forma a la idea de que una ciudad son sus relaciones y no sus construcciones. Estamos reinventando la ciudad como un espacio común. A todos estos movimientos y movilizaciones les hemos asignado diferentes nombres, como beta urbanism, hand-made urbanism, DIY urbanism. Todos tienen en común la voluntad de hacer cosas juntos, de disputarle a los urbanistas su hegemonía sobre la urbe y, en fin, de mostrar que otro mundo es posible: será vulnerable, será transitorio, será esporádico,… pero será de todos y de nadie al mismo tiempo. Su fragilidad es lo que tiene de amoroso, como también su transitoriedad, ese no estarse quieto y su querer devenir otra cosa, es lo que lo hace habitable. Su naturaleza intermitente o esporádica también la podemos vivir como una protección respecto de las  formas identitarias de agruparnos, siempre tan atractivas al principio como coercitivas para quienes quieren discrepar o ser diferentes.
+
+
+
+
+===Protocolos e mediação técnica===
+
+Protocolos como uma forma de expressão de tecnologias sociais.
+
+Alguns protocolos:
+*modelos de licenças autorais utilizados => regimes de uso, acesso e propriedade;
+*forma de organização e participação => princípios de abertura e colaboração;
+*escolhas tecnológicas e infraestruturas
+*políticas de documentação;
+*
+
+Um laboratório funciona segundo um conjunto de protocolos. Os protocolos podem ser entendidos como acordos sociais, convenções (formais ou informais) que atuam com relativo “automatismo” sobre as configurações da ação humana. Em certo sentido, os protocolos podem ser tomados como formas de mediação técnica da ação humana, uma vez que transmitem para novas relações os modos de agenciamento, princípios e orientações definidos alhures. Na medida em que lidamos frequentemente com protocolos que se realizam através de tecnologias da informação digital, capazes de avaliar, registrar e autorizar determinadas ações, também devemos levar em conta a definição de protocolo para um cientista da computação: forma de obtenção de auto-regulação voluntária num ambiente de ações contingentes (GALLOWAY, 2004).
+
+Os protocolos são, portanto, importantes tecnologias e mecanismos para tornar duráveis e transmitir determinadas formas de ação e organização social. Ao investigarmos a criação e as configurações dos protocolos sob esta perspectiva, dialogamos com problemas caros à teoria social e política contemporânea: formas de individuação, agenciamentos a-significantes e servidão maquínica (LAZARATTO, 2010); agência dos objetos e artefatos (LATOUR, 2005), técnicas e formas de exercicio do poder (FOUCAULT, 1997); recursividade como formas de ampliação de práticas sociais (KELTY, 2008). Quais os protocolos produzidos por determinadas comunidades de cientistas amadores e tecnoativistas? Como eles apontam para estratégias de reprodução social e para atuação sobre o ecossistema que informa seu campo de ação?
+
+----
+
+Foucault: 
+
+“The exercise of power is not added on from the outside, like a rigid, heavy constraint, to the functions it invests, but is so subtly present in them as to increase their efficiency by itself increasing its own points of contact. The panoptic mechanism is not simply a hinge, a point of exchange between a mechanism of power and a function; it is a way of making power relations function in a function, and of making a function function through those power relations (Foucault [1977, pp. 206-7]).
+
+
+----
+
+
+(Prescription – Latour) “I will call . . . the behavior imposed back onto the human by nonhuman delegates prescription. Prescription is the moral and ethical dimension of mechanisms. In
+spite of the constant weeping of moralists, no human is as relentlessly moral as a
+machine. . . . We have been able to delegate to nonhumans not only force as we have known it for centuries but also values, duties, and ethics. It is because of this morality that we, humans, behave so ethically, no matter how weak and wicked we feel we are (Latour [Where are the Missing Masses, 1992, p. 232]).
+
+Technical mediation is a form of delegation that allows us to mobilize, during inreractions, moves made else-where, earlier, by other actants. It is the presence of the past and distant, the presence of nonhuman characters, that frees us, precisely, from interactions (what we manage to do, right away, with our humble social skills). (Latour: On technical mediation)
+
+[técnica como meios-fins] p.53
+But techniques are not fetishes, they are unpredictable, not means but mediators, means and ends at the same time; and that is why they bear on the social fabric.
+
+Society is not stable enough to inscribe itself in anything. On the contrary, most of the features of what we mean by social order - scale, asymetry, durability, power, hierarchy, distribuition of roles - are impossible even to define without recruiting socialized nonhumans. Yes, society is construct, but not socially constructed....Humans, for millions of years, have extended their social relations to other actants with which, with whom, they form collectives.
+
+
+Sociedade e Tecnologia e não são duas entidades ontologicamente distintas, mas fases distintas de uma mesma ação essencial.
+(Latour - Tecnologia é a sociedade feita para durar).
+
+
+----
+
+[Codigo Técnico da Sociedade] The revised technocracy thesis agrees with Habermas that in advanced societies considerations of proper functioning and efficiency of the technologies through which progress has been channeled increasingly replace communicative interaction. However, it adds further that the design of these technologies, and therefore the criteria of efficiency, is not neutral but is normatively biased through delegations that favor the hegemonic interests. These most general delegations are embodied in technical design criteria so basic they form a background of unexamined cultural assumptions about technology. I call these assumptions the 'technical code' of the society (Feenberg [1992a, pp. 313-15]).
+
+----
+
+A.Lafuente: "El	protocolo es quizás la mejor forma de hacer sostenibles los valores que	nos conforman y que queremos conformar."
+
+===Infraestruturas===
+
+A infraestrutura de um espaço através do qual a ação se desenrola e possui uma dupla característica: é aquela dimensão mais “invisível”, menos percebida, uma quase segunda-natureza; e ao mesmo tempo é aquela dimensão com forte potencial de determinação/orientação da ação. Na análise das iniciativas promovidas pelos laboratorios ciudadanos, a infraestrutura deve ser observada como um importante componente de sua configuração, e poderá incorporar tanto as soluções tecnológicas adotadas (quais tecnologias de comunicação são selecionadas para mediar e organizar os processos do laboratório e a produção de conhecimentos?); como os arranjos institucionais construídos para abrigar o desenvolvimento das ações. Neste sentido, dialogamos com problemas caros à sociologia da tecnologia (LATOUR, 1994; WINNER, 1986; MUMFORD, 1964), e à ciência política e econômica sobre os arranjos de governança institucional (OSTROM; HESS, 2007) necessários para fomentar a produção e a manutenção de ambientes produtivos e sustentáveis, social, ambiental e economicamente.
+
+*Sociologia da técnica e da tecnologia.
+*Arranjos sociotécnicos
+*Design
+
+Políticas do Digital: efeitos da mediação técnica (especialmente as TICs) nas formas de produção/acesso ao conhecimento; e nos modos de organização social.
+
+Em direção à Soberania Tecnologia.
+
+Arquiteturas distribuídas X centralização: 
+
+(sobre recursividade - C.kelty): "Una preocupación que resuena con la caracterización que Chris Kelty ha hecho del software libre como un fenómeno recursivo que se preocupa por la sostenibilidad material de los públicos que trae a la existencia. El procomún adopta en este  aso una doble dimensión; es un objeto epistémico: un libro sobre cultura libre que es traducido; pero es también la infraestructura  material del proyecto y su forma organizacional (colaborativo, horizontal y abierto)." (ESTALELLA; ROCHA; LAFUENTE, 2013).
+
+
+(enabling infrastrucute) We therefore felt directly interpelated by some of these comments and denunciations,
+and wondered what it would be like if we were to have the gatherings re-functioned
+from the point of view of our ethnography. That is, to study #edumeet not as the object
+of our ethnography but as its enabling infrastructure. (Corsin y Estalella).
+
+----
+
+BOULLIER, Dominique. Cosmopolitical composition of distributed architectures.
+
+This is why discussing a cosmopolitical vision of distributed architectures may become very tricky, or at least challenging, because it would require to acknowledge both positions — the militant one and the exclusively technical, purist one — as part of the composition process, but in a larger framework that will give room to the innovation people make in real settings.
+
+This is something Francesca Musiani (2015) describes quite well when she lists which features can be distributed in a distributed architecture: index, storage, search, ranking, updates, and so on. This specific design will produce very different “styles” of distribution, accounting for the sociotechnical composition as much as idioms account for socio-linguistic patterns (Gagnepain, 1990). When speaking of distribution, stakeholders must always be explicit about which features are really distributed.
+
+From Haraway, we learned that becoming (Deleuze’s “devenir”) is not a matter of facts, of progress, of control but a capacity to be affected by the companion species — that might be animals or cyborgs — to “become with”. A distributed architecture requires that all participants accept to be affected by the flows and exchanges among peers, as it is the case for the peers who let their machine become a server, a computational resource, or anything else that the networked collective experience needs in order to survive.
+
+From Sloterdijk, we learned that the design of “envelopes” (i.e., technical and institutional containers to be collectively experienced from within) is the only way to maintain a climate, a collective climate, from atmosphere to political life. But no one can ever pretend to monitor this climate and these envelopes from outside, contrary to the modernist saga (“the modernist is the one who believes he never was within”). It must be maintained from within, and we must accept, by doing so, to be affected by the very phenomenon that is being built. Distributed architectures cannot be understood but from within, from the activity that makes them work, because their versatility remains too difficult to represent in traditional (modern) ways.
+
+My “cosmopolitical” compass tries to account for these choices and for the political work of “composition” which is at the core of distributed architecture development. This compass uses Latour’s (1993) insights about modernism as a detachment process and Stengers’ account of sciences (2011, 2010) where uncertainty is gaining a status as such.
+
+By positioning every stance in a dispute or in a controversy along these axes, the cosmopolitical compass enables to accept the pluralism of positions and attitudes, and reveals the need for a composition work that cannot discard any of the positions a priori.
+
+===Comunidade===
+
+Modos de vida em comum, tecer relações, reassembling the social?
+
+Neste contexto o termo comunidade não deve ser entendido em sua acepção identitária. Pensamos, sobretudo, em devires comunitários emergentes em modos de associação capazes de abrigar novas singularidades (DELEUZE; GUATTARI, 2005; AGAMBEN, 1993) que dão existência a novos atores políticos. Neste sentido, a comunidade tratar-se-ia de formas de produção do comum (recursos materiais, conhecimentos, formas de vida, tecnologias) através dos quais a comunidade e os seus atores produzem-se mutuamente em tensão com as fronteiras que delimitam o dentro e o fora (LAFUENTE, 2015; HARDT; NEGRI, 2009). Quais os mecanismos e as condições de pertencimento e acesso ao comum produzido em comunidades abertas (e neguentrópicas)? Nesta perspectiva, interrogamos como as práticas e os saberes produzidos pelo Laboratorio del Procomún enfrentam os problemas relativos aos mecanismos de identificação e de pertencimento, ou seja, quais suas formas de “fazer” comunidade e de instituir um comum?
+
+Simetricamente, como tais dinâmicas produzem e dão a ver novos atores cognitivos e políticos? Como as formas colaborativas de produção de conhecimento sobre determinados problemas sociais ou populações contrastam o conhecimento instituído a partir de perspectivas não-hegemônicas - os saberes locais, ou “conhecimentos situados” como prefere D.Haraway (1995) - e neste processo produzem fatos científicos e novos sujeitos demandantes de novos direitos?  Ora, como pensar na produção de comunidades sem partir de sujeitos ou actantes pré-constituídos? Problemas análogos encontramos nos debates sobre as interações de cientistas e público interessado nas experiências de comunidades epistêmicas e comunidades de práticas (AKRICH, 2010), e também nas tensões entre as política de reconhecimento e a institucionalização de direitos cidadãos (HARDT; NEGRI, 2009).
+
+---
+
+Laboratórios cidadãos como esta experiencia-lugar que permite a emergencia dessas comunidades sem pressupostos (Agamben); comunidades não-identitárias.
+
+
+---
+
+"Lo que aquí nos interesa es subrayar cómo hemos ido apartándonos de la noción de propiedad para adentrarnos en la de comunidad. Y es que es imposible evitar lo que es obvio: el procomún, los bienes comunes -los commons, en inglés- sostienen y son sostenidos por colectivos humanos. [...]
+
+Las comunidades que crean y son creadas por los nuevos procomunes son entonces comunidades de afectados que se movilizan para no renunciar a las capacidades que permitían a sus integrantes el pleno ejercicio de su condición de ciudadanos o, incluso, de seres vivos.
+
+(LAFUENTE, Los 4 entornos...).
+
+----
+
+Pensar o fazer laboratório como este lugar-experiencia de criação/abertura de controvérsias. Neste sentido, o fazer laboratório, enquanto produção de novas comunidades, é também um modo de remontar o social (reassembling the social - Latour).
+
+Estamos pois, no marco de uma sociologia-antropologia da emergencia, do constituinte.
+
+
+----
+
+*Agamben
+*Simondon
+*Muriel Combe: Individuo e Coletividade
+*Pedro F. Peixoto - texto sobre Latour e Simondon (dossie)
+*Latour
+
+
+===Politicas do Conhecimento===
+
+Conhecimento situado - perspectiva - Haraway
+
+Cuidado - matters of care
+
+Interdependência, vulnerabilidade, afectar-se - Marina Garcés
+
+Ontologia e Ética (Agamben)
+
+Etica, politica e transindividual (Muriel Combe)
+
+
+*Mediação como arte da escuta - Lafuente, Freire, 
+
+Un mediador es alguien muy atento a todos los detalles,	gestos y contingencias.	Un mediador es alguien que ha aprendido a darle valor a lo insignificante, a tomarse en serio todo eso que en general y por el motivo que sea tendemos a desdeñar.
+
+Um mediador es un artista porque no solo hace patente lo invisivel, sino que nos enseña a mirar y a escuchar. Nos ayuda a ensachar nuestra sensorialidad. Son agentes epistemicos y no solo gentes bienintencionadas.
+
+*Dar voz: a humanos e no humanos
+Não é admissível que faltem perspectivas chave, ou que os mais tímidos ou menos treinados não encontrem formas de fazer-se ouvir.
+
+*Comunicar
+
+Amplia a conexão do grupo com outros repertórios ou grupos. Ampliar o repertório de dispositivos utilizados.
+Contribuir para diminuir a distancia entr formatos, linguagens. Um contrabandista que domine os interistícios.
+Outras duas tarefas: animar o coletivo a documentar o que faz, estimular o grupo a prestar contas do trabalho realizado, torna-lo visível.
+
+A documentação permite a replicação e converte o conhecimento que geramos em património comum.
+
+*Mutualizar
+
+A mediação deveria promover a reciprocidade, a remescla e a complexidade.
+
+A recursividade é chave para a experimentaçao e, em grupo, é imprescindible para que se produza uma verdadeira polinização e intercâmbio entre culturas epistêmicas. "Si dar voz nos convierte a todos em pares, mutualizar nos hace parte".
+
+*Infraestruturar os cuidados
+
+mediador - sua principal habilidade é ser imaginativo.
+Espera-se que ele seja capaz de criar situação para que coisas aconteçam.
+
+infraestruturar os cuidados é faze-los visíveis através de práticas concretas e, na medida do possível, materializáveis.
+
+*Ocupar o espaço
+
+o espaço não é mero abrigo de atividades. Ele é um ato a mais.
+Um mediador deveria ser capaz de entender o código que regula o espaço e animar as pessoas a abri-lo e reescreve-lo.
+
+*Ocupar o tempo
+
+O tempo é um grande escultor e talvez o maior aliado.
+O mediador deveria ter a habilidade para sgerir outras formas de nos explicar, também válidas mas que obedeçam  alógicas distintas, com distintas raizes e que autorizam outras formas de trabalhar juntos.
+
+---
+
+
+"As Douglas Holmes and George Marcus have put it, the classic
+scene of fieldwork engagement today ought perhaps to be ‘re-functioned’ as an
+experimental collaborative space, where the critical consciousness, narratives and
+sensibilities of fieldworkers and informants interlace and enmesh in shared soundings
+and explorations, shaping our interlocution as mutual ‘epistemic partners’ (Holmes and
+Marcus 2012, 129). (Corsin y Estalella)
+
+Elsewhere Marcus has suggested that in exploring ways through which such forms of
+deferral may become pedagogically and politically functional, anthropology ought to
+experiment with registers other than those of discourse and writing, in closer alliance
+with what he calls ‘“third spaces,” archives, studios, labs, “para-sites” and the like’
+(Marcus 2012, 430). (Corsin y Estalella)
+
+----
+
+
+
+Fortalecer a importância do processo, alem do resultado.
+Tolerancia com a incerteza e com os indecisos.
+Ser lento. Si queremos escuchar, experimentar y colaborar hay que disfrutar de la lentitud.
+
+*Formação de mediadores:
+Os mediadores não são meros agendes de cuidados. Também queremos pensa-los como produtores de conhecimento enquanto promovel um projeto em torno do qual deveria se formar uma comunidade que deseja trabalhar de forma aberta, colaborativa e experimental.
+Os mediadores devem entender que os cuidados não são apenas necessários para criar um ambiente hospitaleiro, senão também um metodo de trabalho: uma maneira de escutar, perguntar, contrastar e acompanhar, capaz de produzir outro tipo de conhecimento. Incluir o cuidado não é apenas uma forma de fazer melhor as coisas, senão de fazer coisas distintas.
+
+
+
+"De la ética de los valores hemos de transitar a la de las capacidades si queremos entender cómo es la dinámica de producción del procomún, pues un bien común no es más que una estrategia exitosa de construcción de capacidades para un colectivo humano. 
+
+Si la ética de los valores nos ayuda a entender los movimientos que están conduciendo a la formación de un tercer sector de la economía y del conocimiento distinto a los tradicionales privado y público, la ética de las capacidades nos permite avanzar en comprensión de cuáles son las políticas y las acciones a emprender (Sen, 1998; Nussbaum, 2007; Cortina, 2002). (LAFUENTE, Los 4 entornos...).
+
+===Prototipos e Prefiguração===
+
+Foco na noção de prototipagem: é o ponto de encontro entre a cultura hacker-maker com o ethos científico. Ela difere da ação orientada ao impacto-resultado. O modo de protótipo pode ser uma boa resposta da pesquisa cientifica ao excesso de abstração-descontextualizado academico e ao excesso instrumental-pragmático de interesses politicos-mercados.
+
+Do protesto à proposta.
+
+Da ação política ideologizada à ação política pragmática => comunidades de práticas.
+
+Dimensão prática ; Prefigurativa
+
+Ficcionar o real. Política como ficcão, criação.
+
+Dimensão experimental
+
+Antropologia/Sociologia das práticas.
+
+---
+
+Gambiarra e Simondon => experimental, solução marginal, adequação sociotécnica, subversão. Gambiarra como objeto técnico aberto. Capacidade de manter a abertura, incompletez. Guarda sempre algo de inacabado e por isso é aberto a novas reapropriações e inventividade. É o contrário da caixa-preta, e tambem subverte a relação passiva de consumo do objeto técnico. Guarda algo de transindividual, pois está entre um objeto de criação individual e coletiva.
+
+"A tecnicidade em jogo na gambiarra ou a gambiarra pensada como relação com a tecnologia, como modelo possível para o tecnólogo (o representante dos objetos técnicos na cultura) ou ainda como relação do homem com o mundo contém a indeterminação e o inacabamento necessários, conforme Simondon, para uma relação entre cultura e técnica que escape seja à mera utilidade, seja às determinações ou valorações intragrupais. Conforme Guchet, “o objeto técnico só é objeto da cultura se ele introduz na existência dos grupos uma dimensão de transcendência, de inacabamento que os impulsiona a se abrir e se transformar” (2010, p. 245). Ainda que de modo pontual, a gambiarra materializa esse impulso à abertura e à transformação, uma vez que é um objeto-processo por excelência (BRUNO, 2017, p.147).
+
+---
+
+"Los prototipos se piensan convencionalmente como tecnologías de prueba, pero en MLP son algo distinto de un dispositivo en fase beta o en un estado promisorio. Orientado a la producción cultural antes que a la exposición, la creación de cada prototipo va acompañada de un ejercicio de ensamblaje: la construcción de un contexto para la experimentación ciudadana, un singular ejercicio de tecno-sociabilidad." (ESTALELLA;ROCHA;LAFUENTE, 2015).
+
+---
+
+(limiaridade)
+The public of makers and citizen scientists formed around prototyping with open source hardware seems to show a possibility of governance, which actively embraces paradoxes  and liminality (Turner 1985).  Rather than trying to achieve an ideal state, this tinkering with politics and design happens through socio-technical rituals in the hackerspaces and makerspaces, which enable the  practitioners to experience firsthand the paradoxes behind various scenarios and thus liminality. [...]
+
+The OSH supports the freedom to explore, rethink and tinker with nature, politics, society, technology. It challenges both the epistemic (improving knowledge about nature) and normative (improving society) expectations from science.  It brings together private experiments, creative explorations, and public aspirations of restoring an active citizenship and public sphere through (open and citizen) science, which are often at odds with each other. These paradoxical functions of the OSH form the liminality, which I claim enables the open hardware to remain open to individual experiences and experiments and resist the attempts of being misused for one particular agenda.
+
+The maker activities democratize the design of the instruments while exploring various conflicting political, but also creative, artistic and unexpected uses as in the case of the DIY air pumps, which I describe as liminality (Turner 1969). While anthropologists use this concept to describe the ambiguous and transitory phases during rituals or other transformative, social and cultural changes and events, the concept can also capture the social and technical ambiguity behind involved in the maker culture. [...]
+
+Instead of limiting the technical and normative aspects behind such efforts to issues of autonomy of the subject or some ideal notion of a community (and numerous reiterations of the communitarian and libertarian discourses), I emphasize the liminal and liminoid (Turner 1985) properties of open hardware design.
+
+Can we have politics, which is not based on insights and moral imagination as the forces driving any actions? The OSHW engagements seem to show  a possibility of such a politics, in which actions and material engagements in marginal places lead to creative geopolitical experiments and more resilient, but also inclusive politics.  This politics is not yet fully realized, but it inspires us to question the genealogy of our concept of governance. (KERA, 2017).
+
+----
+
+"We will pay particular attention to three features which most free culture collectives emphasize as central to their practice: (i) the archival technologies and documentary legacies that enable access to free cultural works; (ii) the materiality of openness, and; (iii) the pedagogy of liberation through which activists strive to elicit ‘freedom’ as a social and cultural form.
+
+We borrow the notion of prototype from the practice of free culture activists themselves. As we deploy it here, the notion of an ethnographic prototype attempts to capture the ecology of infrastructural processes through which the relations between research problems, questions and answers shift and on occasions double-back on each other. It points to a form of ethnography that takes its own changing infrastructure as its object of inquiry. In this sense, we may speak of prototypes as boundary objects or zones of infrastructural enablement, where objectives, objects, and obstacles are integrated as part of the hardware of research.
+
+"in our ethnography, this took the shape of an infrastructure of apprenticeships: the experience and design of an ethnographic field where what gets foregrounded is not just the zone of problematization through which relations grope for and try to get a handle on the contours of an emerging situation, nor the equipment that becomes second-skin to such an epistemic region (Rabinow et al. 2008), but a form of ethnography that becomes aware of its own material needs as a culture of mutual learning.
+
+"A prototype is a socio-technical design characterised by the ‘openness’ of its underlying technical and structural sources, including for example access to its code, its technical and design specifications, and documentary and archival registries; therefore, one whose designs remain open for others to read, edit, copy and distribute freely (Corsín Jiménez 2014).
+
+(free software) provides the infrastructure through which such arguments can be made: it functions thus as a ‘recursive public’, where communities of free culture activists ‘self-ground’ or infrastructure themselves into the political project they claim an interest in (Kelty 2008).
+
+
+"Prototypes are infrastructures that take their own opening and disclosure – as material, technical and socio-political forms – as their object of action and inquiry". p.26.
+
+This is not unlike how Lury and Wakeford themselves read the affordances of inventive methods: ‘inventive methods’, they say, ‘are ways to introduce answerability into a problem.’ (Lury and Wakeford 2012, 3) They are ‘inventive’, therefore, not because they introduce an element of novelty into our understanding of the social but because they succeed at transforming the environment and infrastructures of the empirical into/as problem.
+
+What would ethnography look like as a prototype of one such infrastructure of apprenticeships?
+
+----
+
+BRUNO, Fernanda. Objetos técnicos sem pudor: gambiarra e tecnicidade. Revista Pós-Eco, v.20, n.1, 2017. https://revistas.ufrj.br/index.php/eco_pos/article/view/10407
+
+KERA, Denisa. Maker Culture Liminality and Open Source (Science) Hardware: instead of making anything great again, keep experimenting! LIINC Revista.  v. 13, n. 1, 2017  http://revista.ibict.br/liinc/article/view/3875
+
+2017. ‘Political exhaustion and the experiment of street: Boyle meets Hobbes in Occupy Madrid.‘ (With Adolfo Estalella.) Journal of the Royal Anthropological Institute, Vol. 23, Issue S1, pp. 110-123
+
+2016. ‘Ethnography: a prototype.’ (With Adolfo Estalella.) Ethnos, online first, DOI: 10.1080/00141844.2015.1133688. Special Issue, Obstruction and Intervention, edited by Rane Willerslev, Lotte Meinert and George Marcus.
+
+===Documentação, registro e comunicação===
+
+Formas de visibilizar o comum e o processo
+
+Formas de produção e registro colaborativo
+
+Linguagem e Comunicação sensível.
+
+Replicabilidade
+
+Política do sensivel, políticas da escrita: Rancière.
+
+A documentação deveria ser capaz de produzir sua comunidade de "leitores".
+
+
+
+"It also means that archives become the infra-ontologies of prototyping. The
+archive is the place that every prototyping project keeps referring back to, for every
+ramification or extension of a prototype needs to leave testimony of its design changes
+in the archival registry. Whilst a prototype grows and changes and multiplies into many
+versions of itself (more than many), the archive never reaches closure proper, it is
+always less than itself (less than one), for it must remain permanently open to receive
+new updates and edits to existing registries. We may think thus of the process of
+prototyping as enacting a figure of complexity that is at once ‘more than many and less
+than one’ (Corsín Jiménez 2014). (Corsin & Estalella)
+
+
+"[critica] If it was a methodological insight about the prototyping of
+ethnography, whilst probably valuable for anthropologists, it was less so for the free
+culture movement. On the other hand, if it was an insight about how the city learns, it
+remained ambiguous and to all purposes undocumented how these sources of
+apprenticeships could be made available to others." (Corsin & Estalella)
+
+
+
+Referências:
+
+La arte de documentar - Lafuente e Freire. https://www.academia.edu/33809850/El_arte_de_documentar
+
+TSENG, Tiffany. Build in Progress: Closing Down and Opening Up, https://medium.com/mit-media-lab/build-in-progress-bids-adieu-2ae0e6cfd82c
+
+https://links.fluxo.info/bookmarks/polart/documenta%C3%A7%C3%A3o
+
+==O comum, o transindividual e experimentação política==
+
+Laboratorios: epistemes e política
+
+Questões gerais:
+
+*comum e novas formas da política
+*comum e o transindividual => com relação à agência, quando falamos da política do comum, aquele que "age" não é o sujeito político - indivíduo ou organização. A agência relaciona-se à emergencia do transindividual => algo do pre-individual (uma dimensão não "consciente", não individual) em contato com dimensão supra-individual.
+
+*saber-poder e governamentalidade X ciência comum que não se converte tem tecnologia de governo.
+
+Diálogo com os novos municipalismos: produção do comum como alternativa à governamentalidade??
+
+Duas tensões:
+*economia: em suas formas de captura, valorização, expropriação do comum.
+*política: participação convertida em tecnologia de governo.
+
+
+===Comum, Procomún, Commons===
+
+Nem público-estatal e nem privado, mas aquilo que é produzido entre todos, e cuja existência depende de uma comunidade que produz e mantém sua existência como recurso comum, e cujo usufruto não é passível de apropriação ou delimitação exclusiva (LAFUENTE, 2015). Além dos bens naturais, podemos agregar a esta categoria a cultura, o conhecimento, a linguagem, entre outros. O que se torna commons não é um recurso que pré-exista enquanto tal. O commons é sempre o resultado de uma “fabricação”, que surge simultaneamente à  comunidade de usuários que “cuidam” da sua manutenção, das práticas, dos protolocos e da infraestrutura necessária (LAFUENTE, 2008).
+
+As políticas de produção e de gestão do commons são hoje objeto de intensa reflexão na teoria política e econômica contemporânea (LAVAL, C; DARDOT, 2015; HARDT; NEGRI 2009; OSTROM; HESS, 2007). Dentro deste vasto universo, nossa pesquisa focaliza as dinâmicas de produção e acesso ao conhecimento enquanto commons. Tal perspectiva reforça, portanto, a transversalidade entre os eixos anteriores: protocolos, infraestrutura e comunidade. Como o Laboratorio del Procomún enfrenta as tensões entre a abertura e o compartilhamento de dados e informações, necessário aos processos de colaboração, diante das dinâmicas de apropriação exclusiva e privatização do conhecimento? O que signfica tomar o conhecimento enquanto commons em direção à políticas de inovação aberta (KAPCZYNSKI, 2010; ALBAGLI; MACIEL 2009; BOYLE, 2010; MOULIER-BOUTANG, 2001)?
+
+Acepções:
+*O comum como uma forma de gestão/organização? (Ostrom...)
+*O comum como substantivo e como produção (Negri, Virno, general intelect....)
+
+
+Relações teóricas
+*O comum e a linguagem: o experimentum linguae (relações entre o Lafuente X Agamben, Virno).
+*O comum e a política do dividual: é pré-individual e supra-individual. Está no entre, nas mediações (relações com Simondon). 
+
+Problemas: 
+*Fragilidade do comum é também sua força.
+*Tensão entre o comum (intangível, sutil, não-codificado) X formas de codificação e cercamento.
+*O comum só se manifesta enquanto tal (no caso da linguagem) quando se expressa, quando adquire existencia e se torna "participável". O risco, neste momento, é ele se tornar "autonomo" com relação à coisa mesma, podendo ser codificado, apropriável.
+*Quais as novas instituicionalidades?
+*Como dar resiliência e recursividade, como dar capacidade de propagação?
+
+----
+
+
+Comum como regulação política alternativa ao universal-abstrato-geral dos direitos.
+
+Exemplo do Lafuente: categoria "deficientes físicos" X vidas fora do catálogo (velhos, crianças, discapacitados, viciados, doentes crônicos...).
+Quais são as características comuns entre eles? Outra forma de luta pela constituição das infraestruturas para novos direitos.
+
+Conhecimento novo pode ser produzido por um "cualquer" (o cualquer do Agamben?).
+
+
+----
+
+"De manera sintética: el procomún es traído a la existencia en España como un objeto epistémico, un dominio experimental que se distingue de las formulaciones que convencionalmente lo han pensado como un tipo de bien o un régimen de propiedad. Esta peculiar confguración dota al procomún y a su investigación de una condición distintiva frente a otras geografías que se evidencia en un doble desplazamiento: la emergencia de nuevos objetos que se piensan como procomunes y la ubicación de su investigación en el dominio de la producción cultural y creativa.[...]
+
+Charlte Hess (2008)apunta un argumento planteado anteriormente por Antonio Lafuente (2007): los nuevos procomunes se hacen visibles cuando esos bienes que son de todos y no son de nadie comienzan a estar amenazados; en torno a ellos surge entonces una comunidad de personas concernidas por el sostenimiento de esos recursos (Lafuente y Corsín Jiménez, 2010). [...] 
+
+En relación con esa diversidad queremos platear nuestro primer argumento: el trabajo realizado por el Laboratorio del procomún de MLP ha traído a la existencia un procomún de una rara y excepcional singularidad, como definen sus mismos autores: un objeto epistémico través del cual quienes se reúne en torno a él problematizan todo tipo de dominios, prácticas y formas de organización social; ya sea la empresa, el cuerpo, la memoria o la ciudad... (Lafuente y Corsín Jiménez, 2010). [...]
+
+El procomún constituye un objeto epistémico: un método de investigación, un espacio experimental (literalmente) o un objeto de conocimiento. [...]
+
+El procomún pasa en su planteamiento de bien sustantivo a verbo activo: procomunizar, que es tornar en bien común objetos diversos mediante la experimentación ciudadana." 
+
+El procomún no es simplemente un recurso o un régimen de propiedad, sino una técnica para producir problemas.
+
+La mayor parte de los trabajos que recoge este monográfco se acercan a la construcción de nuevos procomunes desde lo empírico, ya sea mediante el análisis o mediante el activismo político comprometido. (ESTALELLA; JARA; LAFUENTE, 2013).
+
+----
+
+"Esta parte informal de las relaciones, proliferativa y cotidiana, de baja intensidad y mucha densidad (Delgado, 2007), y que es esencial para que las cosas funcionen debería ser puesta en valor y considerada como un bien común construido entre todos que, en consecuencia, no pertenece a los jefes, ni a comité alguno de representantes. Desde luego no funciona como una instancia de poder (que siempre pueden ser captadas e integradas al cuadro) sino como el ámbito de lo común, de la capacidad común (Rancière, 2006). (LAFUENTE, 200X).
+
+----
+
+"Gastou-se muita retórica sobre o assunto, pretendeu-se definir um “terceiro gênero” de propriedade, uma nova forma de apropriação além daquelas praticadas até hoje. Mas estas definições não têm consistência, porque se baseiam ilusoriamente em uma concepção expansiva do direito de propriedade na maturidade capitalista: o comum é aqui concebido como extensão funcional da propriedade privada ou como instituição participada e democrática da capacidade pública de apropriação. A nossa proposta é considerar o comum não como um terceiro gênero de propriedade, mas como modo de produção.
+
+"Parece-nos que o comum constitui um fundo ontológico, produzido pela atividade produtiva humana no processo histórico. Soubassement, fundo ontológico da realidade social produzido pelo trabalho: o que significa exatamente? Que o comum é sempre uma “produção”, é natureza regulada ou transformada, ou simplesmente produzida. O comum é, portanto, um recurso apenas como um produto – um produto do
+trabalho humano e, portanto, inserido no regime capitalista imediatamente atravessado por relações de poder.
+
+O caráter “comum” da produção torna-se substantivo devido a um soubassement não mais simplesmente histórico, mas ativo, subjetivo, cooperativo, fundado na e precondicionado pela organização cooperativa, comum do trabalho. Estamos, assim, no início de um percurso
+de definição substantiva do comum na idade do trabalho cognitivo.
+
+Consequentemente, a apropriação capitalista apresenta-se como uma figura completamente transformada e a apropriação do trabalho excedente exerce-se não mais por meio da exploração direta do trabalho e sua consequente abstração, mas antes por meio de um novo mecanismo de apropriação, caracterizado pela extração do comum como constituição da produção social geral.
+
+É evidente, entretanto, que não pode haver analogia alguma entre aquele “comum” pré-capitalista, cuja expropriação é necessária à
+construção do capital, e o “comum” como hoje se apresenta à nossa experiência.
+
+O capital perde aqui a sua dignidade que consistia em organizar a produção e em imprimir à sociedade um desenvolvimento. O capital é aqui obrigado também a reorganizar e a mostrar – de forma extrema – a sua natureza antagonista. Isto significa que a luta de classes se desenvolve em torno do comum. E, pelo que até aqui dissemos, vê-se claramente que há duas figuras do comum: uma do comum submetido à extração capitalista do valor, outra do comum como expressão das capacidades cognitivas e produtivas da multidão. Entre estas duas formas de comum não há somente contradição objetiva, mas antagonismo subjetivo". (NEGRI, 2017).
+
+----
+
+[Raquel Gutierrez Aguilar, Horizontes comunitario-popular: producción de lo comun más allá de las politicas estado-centricas.]
+
+Lo común bajo esta perspectiva deja de ser objeto o cosa  bajo dominio de algunos, para entenderse como acción colectiva de producción, apropiación y reapropiación de lo que hay y de lo que es hecho, de lo que existe y de lo que es creado, de lo que es ofrecido y generado por la propia Pachamama y, también, de lo que a partir de ello ha sido producido, construido y logrado por la articulación y el esfuerzo común de hombres y mujeres situados histórica y geográficamente. De ahí que resulte pertinente indagar en la producción de lo común, de sus lógicas asociativas y sus dinámicas internas como cuestión fundamental de horizontes políticos no centrados en lo estatal —y por tanto en lo público y en lo universal. p.75
+
+
+----
+
+ESTALELLA, Adolfo; ROCHA, Jara; LAFUENTE, Antonio. Laboratorios de procomún: experimentación, recursividad y activismo. Revista Teknokultura, (2013), Vol. 10 Núm. 1: 21-48.
+
+NEGRI, Antonio. O Comum como modo de produção. Caderno de Leituras, n.52, 2017.
+
+===Política Transductiva e Transindividual===
+
+
+*questão da agencia
+
+[transducao, intuiçao, deduçao, induçao]
+Portanto, transdução não é apenas operação do espírito; ela é também intuição, pois ela é aquilo  pelo que uma estrutura aparece em um campo de problemática como trazendo a resolução dos problemas colocados. Mas ao contrário da dedução, a transdução não vai buscar alhures um  princípio para resolver o problema de um campo: ela extrai a estrutura resolutiva das próprias  tensões desse campo, como a solução supersaturada se cristaliza graças aos seus próprios potenciais e segundo a espécie química que ela contém, não por contribuição de qualquer forma estrangeira. 
+
+Ela tampouco é comparável à indução, pois a indução conserva bem as características dos termos de realidade compreendidos no campo estudado, extraindo as estruturas da análise desses mesmos  termos, mas ela só conserva aquilo que há de positivo, ou seja, aquilo que há de comum a todos os termos, eliminando aquilo que eles têm de singular; ao contrário, a transdução é uma descoberta de  dimensões de cada um dos termos que são colocadas em comunicação pelo sistema tal que a realidade completa de cada um dos termos do campo possa vir a se ordenar sem perda, sem  redução, nas estruturas novas descobertas; a transdução resolutiva opera a inversão do negativo em positivo: aquilo pelo que os termos não são idênticos uns aos outros, aquilo pelo que eles são díspares (no sentido que o termo toma na teoria da visão) é integrado ao sistema de resolução e se torna condição de significação;
+
+*Instituído (do trabalho) - cf. Dardot y Laval:
+todos os recursos transpersonales y genéricos que, ao não pertencerem a ninguém, nao podem ser assimilados a um "capital humano". Dimensão inapropriada do comum profissional, a única que torna possível o trabalho individual.
+
+===Protótipo, Laboratorios e Experimentação política===
+
+Ponto de encontro entre as reconfigurações nos modos de conhecer (políticas do conhecimento) e nos modos de representação/organização da política. 
+
+*novas ontologias 
+*prototipagem: abertura e indeterminação
+*minoridade
+*mesopolítica como pensar-agir pelo milieu
+
+
+Latour: estudos sociais em ciência e tecnologia e sua contribuição à teoria política
+
+Simondon e Aganbem: novas comunidades políticas
+
+Stengers: mesopolítica e cosmopolítica
+
+Marres, Jimenes => experimental political ontologies.
+
+
+Scott Lash: "Es importante apuntar que Latour habla aquí de “Constitución” en lugar de “modo de clasificación”. Ello se debe a que estos marcos no tratan sólo de clasificación y epistemología, sino también de representación política. Latour sostiene que esta distinción entre representación política y representación epistemológica es una de las dicotomías tendenciosas de la Constitución moderna. Sin embargo, Latour no fue el primero en hacer este comentario. En su clásico artículo “Can the Subaltern Speak?” Gayatri Spivak nos recuerda la naturaleza ideológica de esta dicotomía, la cual, en efecto, tiende a limitar las oportunidades del discurso subalterno[2]. Al igual que Spivak, Latour sostiene que los falsos dualismos de la modernidad están enraizados en la bifurcación de estas dos formas de “representación” y “delegación”, esto es, de representación política en los parlamentos y el Estado, por un lado, y de representación epistemológica (o clasificatoria) y delegación en las ciencias, por otro."
+
+==Pesquisa em realização, anotações e reflexões==
+
+
+Problema enfrentado: como professor e pesquisador na universidade, na minha prática de ensino e pesquisa, confronto-me com a necessidade de promover outras formas de pesquisa-ensino. Na experiência com projetos de pesquisa e extensão, incubadoras, centro de inovação e atuando na formação docente tenho procurado desenvolver uma prática de produção de conhecimento que:
+
+1. Reconheça e atue sobre as políticas de conhecimento (relações saberes-poderes) e, no contexto da crescente mediação das TICs, seja capaz de responder à nova política do digital.
+
+2. Conhecimento situado, solidário, implicado, aberto e colaborativo (matters of concern, matters of care, open and free, comum)
+
+3. Prático, experimental, prototipagem, mas não instrumentalizado
+
+4. Capaz de reconhecer a agencia da dimensao tecnica, tecnopolitica, dos aparatos tecnicos e organizacionais. Uma sociologia da técnica combinada à antropologia das práticas. Dimensões maquínicas, a-significantes.
+
+5. Dimensao sensivel, comunicativa, afectiva. Corpo, linguagens.
+
+
+O comum como novo campo político.
+
+
+
+===Escritos relacionados ao projeto===
+
+*Posts no Blog:
+
+#Sentidos para uma travessia https://pimentalab.milharal.org/2017/08/08/sentidos-para-uma-travessia/
+#El proyecto Buen Conocer: Los comunes contra el capitalismo cognitivo https://pimentalab.milharal.org/2017/08/11/el-proyecto-buen-conocer-los-comunes-contra-el-capitalismo-cognitivo/
+#Tecnologias de pertencimento e produção do comum: ocupas, praças e jardins https://pimentalab.milharal.org/2017/08/14/tecnologias-de-pertencimento-e-producao-do-comum-ocupas-pracas-e-jardins/
+#Política do protótipo: o caminho se faz caminhando https://pimentalab.milharal.org/2017/09/01/politica-do-prototipos/
+#Invisível comum: https://pimentalab.milharal.org/2017/09/11/invisivel-comum/
+#Tessituras de uma cultura tecnopolítica: https://pimentalab.milharal.org/2017/09/19/sol/
+#Pequenas infraestruturas da vida em comum: https://pimentalab.milharal.org/2017/09/26/pequenas-infraestruturas-da-vida-em-comum/
+
+*Introdução Dossiê Ciência Cidadã e Laboratórios Cidadãos: http://revista.ibict.br/liinc/article/download/3907/3229 
+
+*A periferia contra o estado? Para escapar das ciências tristes! Criemos outras possibilidades: https://urucum.milharal.org/2017/04/24/a-periferia-contra-o-estado/
+
+*Entrevista Revista FAPESP: http://revistapesquisa.fapesp.br/2017/09/22/parceria-com-o-publico/?cat=politica
+
+===Pesquisa Empírica e Estudos de Caso===
+
+
+====Projetos em colaboração com Antonio Lafuente====
+
+*DOCart
+
+Texto: El arte de documentar, Antonio Lafuente, David Gómez y Juan Freire
+
+
+*TecMontRey
+
+Desafio: colocar as humanidades no centro do debate sobre produção tecnológica, energética, urbana, digital, médica, meio ambiente.
+
+Humanidades como parte de um novo arranjo sociotécnico.
+
+
+*Laboratórios Cidadãos => propúblico, em público desde o comum.
+
+Pensar os prototipos de dois eixos:(1)universidade; (2)gestão pública;
+
+Como criar dispositivos de escuta?
+
+Como seria sua caixa de ferramentas
+
+Qual o formato, design de cada laboratório (função tempo, pessoas, local, dinâmica?);
+
+Relação entre 3 saberes: técnicos públicos; ativismo e movimentos cidadãos; acadêmicos, experts, pesquisadores.
+
+Quais as características de cada um desses saberes?
+
+Como prototipar para o público?
+
+Procomún: em provecho de lo comum; está em construção, em movimento.
+
+Como está em construção, depende sempre de uma comunidade, uma temporalidade, de protocolos/acordos.
+
+Propúblico: o público desde o comum.
+
+Público => normatização/standartização e também redistribuição.
+
+Prototipar para o Comum X Prototipar para o propublico: No Medialab os mediadores e colaboradores insistem para ampliar sempre a abertura e aumentar a heterogeneidade. No caso de prototipar para o "publico" o projeto precisa ser "finalista". A condição de "publico" impõe a necessidade de se criar/finalizar algo passível de normatização. Isso significa, num certo momento, colocar limites à dimensão da abertura, ao distribuído, etc.
+
+O procomum, o propublico e novas institucionalidades: https://pad.okfn.org/p/procomun-e-propublico
+
+====Para o segundo semestre de 2017 em Madrid====
+
+Atividades programadas para acompanhar:
+
+*Hackmeeting - Ingobernable - 12 a 15 de outubro de 2017.
+https://es.hackmeeting.org/hm/index.php?title=Hackmeeting2017
+
+*Assemblea Europea Commons - 25 a 27 de outubro 2017.
+https://europeancommonsassembly.eu/
+
+*TranseuropeFestival - 25 a 29 outubro 2017.
+https://transeuropafestival.eu/
+
+*MediaLab - ParticipaLAB - 6 a 18 de novembro 2017
+https://www.facebook.com/MedialabPradoMadrid/videos/vb.167398329956734/1639874686042417/?type=3&theater
+https://twitter.com/medialabprado/status/871693230382997504
+
+*Inovação Cidadã Iberoamérica - 11 a 20 de dezembro
+http://medialab-prado.es/article/convocatoria-abierta-a-residencias-para-el-desarrollo-de-proyectos-de-laboratorios-de-innovacion-ciudadana-en-iberoamerica
+
+====Documentação====
+
+*Analisar a documentação realizada pelos projetos que participaram dos editais do Medialab-Prado.
+
+
+====Videos====
+
+Laboratorio del Procomum - CSIC: https://www.youtube.com/watch?v=oG8PRUznAZY
+
+Que és el procomun: https://www.youtube.com/watch?v=xBtqYMXZhk8
+
+Empresas del Procomun: https://vimeo.com/empresasdelprocomun
+
+====Entrevistas a partir da seleção de experiências abaixo====
+
+*Alberto Corsin - CSIC.
+*Lorena Ruiz Marcos, MediaLab Prado, Coordinadora del Laboratorio de Innovación Ciudadana
+*Pablo ou Mariana - CGIP - LABIC.
+*??? Viveiro de Iniciativas Cidadãs.
+*Contatos do Ecoo - energia solar
+*Javier de Rivera ou outra pessoa do CCCD.
+*Precárias a Deriva, Indaga e outras associções de pesquisa social.
+*Alberto Nanclares - Basurama.
+
+====Experiências para conhecer e investigar====
+
+
+*Laboratórios Cidadãos
+#http://medialab-prado.es/
+#https://www.experimentadistrito.net/
+#http://ciudadania20.org/labsciudadanos
+#http://ciudades-democraticas.cc/
+#Inteligencia Colectiva: http://www.inteligenciascolectivas.org Ver mapa de experiencias em Madrid: https://www.google.com/maps/d/viewer?mid=11xh0J6jFYHxtjMsqW7bFkmCq2PY&hl=es&ll=40.420431727977544%2C-3.6881197188477017&z=12
+#https://dcentproject.eu/es/tecnologias-de-participacion-ciudadana-descentralizadas-d-cent/
+
+*Participação democrática e Gestão de dados
+Ao invés do SMART como modelo tecnopolítica da governamentalidade algoritmica X Laboratórios cidadãos como formas de produzir cidades com cidadãos inteligentes: uma tecnopolítica do experiencial que produz comunidades.
+#https://decide.madrid.es/
+#https://www.decodeproject.eu
+
+*Energia
+#https://maresmadrid.es/energia/
+#http://caminodelsol.org
+#http://www.anpier.org
+#http://ecooo.es
+#https://www.somenergia.coop
+
+*Urbano, Cidade, Experimental
+#http://www.prototyping.es/15m/assembling-neighbours-the-city-as-archive-hardware-method
+#http://urbanbetas.cc/
+#http://ciudad-escuela.org/
+#http://www.inteligenciascolectivas.org/
+#http://viveroiniciativasciudadanas.net/
+#https://www.colaborabora.org
+
+*Grupos de Pesquisa Científica/Acadêmica
+#http://lab.cccb.org/en/ (Barcelona)
+#http://cccd.es/wp/
+#http://cibersomosaguas.net/
+#http://www.ub.edu/opensystems/ (Barcelona)
+
+*Educação Expandida:
+#http://laaventuradeaprender.educalab.es/guias
+#http://www.transductores.net/
+#https://aprendizajescomunes.wordpress.com/
+#http://paisajetransversal.com/
+
+*Okupas:
+#Ingobernable
+#Eskalera Karacol
+#https://voragine.net/cultura-libre/espacios-autonomos-de-experimentacion-e-investigacion
+
+*Pesquisa-Ativista:
+#Precarias a la Deriva: https://www.traficantes.net/dvd/la-deriva-por-los-circuitos-de-la-precariedad-femenina
+#https://voragine.net/cultura-libre/investigar-sin-darse-cuenta-meetcommons-accion-y-documentacion-colectiva
+#http://numeroteca.org/2014/01/20/investigacion-colaborativa-divertida-barata-transmedia-otras-formas-de-entender-la-investigacion/
+(veja mais links ao final deste artigo)
+
+*Associação, Fundações ou Empresas Sociais de Pesquisa e Difusão:
+#Cooperativa de Investigação Social: http://indaga.org/
+#Equipo Andecha - participação e trabalho social: http://equipoandecha.org/
+#FUHEM EcoSol - http://www.fuhem.es
+
+*Bairro:
+#La Gasolinera (@LaGasoli): https://twitter.com/LaGasoli?s=09
+#http://urbanohumano.org/blog/2014/08/13/tactical-urbanism-citizenship-digital-sphere/
+#El campo de cebada: http://elcampodecebada.org/
+
+====Seleção de links====
+
+*https://links.fluxo.info/search/polart/ci%C3%AAncia-amadora [já realizei filtragem]
+*https://links.fluxo.info/search/polart/educa%C3%A7%C3%A3o-expandida [já realizei filtragem]
+*https://links.fluxo.info/search/polart/ciência-cidadã/ [já realizei filtragem]
+*https://links.fluxo.info/search/polart/inova%C3%A7%C3%A3o [já realizei filtragem]
+
+
+
+====Experiências internacionais====
+
+Prototyping Intervention: https://www.dests.de/wp-content/uploads/2017/06/OpenCall_Prototyping_Intervention_Workshop.pdf
+
+http://www.sociology.illinois.edu/doc/pickerin/cybernetics.pdf
+
+
+http://www.ucl.ac.uk/anthropology/studying/ma-materials-anthropology-design
+
+http://designethnography.dundee.ac.uk/
+
+PLaCE International is committed to investigating, re-imagining, and re-invigorating the following areas of concern: curating in and out of place; site-specificity and situated practices; creative intersections with urban and rural geographies; interdisciplinary approaches to renewal and the environment generally; and the intersections of memory, place, and identity - through its research projects, creative programmes, educational activities and international partnerships.
+
+http://www.mappingspectraltraces.org/
+
+http://www.openlivinglabs.eu
+
+====Referencias Brasil sobre Labs====
+
+FONSECA, F. S. Redelabs: laboratórios experimentais em rede (dissertação de mestrado). Campinas: Universidade Estadual de Campinas, 2014. Disponível em: <http://www.bibliotecadigital.unicamp.br/document/?code=000930569&opt=4>. 
+
+FONSECA, F. S.; FLEISCHMAN, L. Arranjos experimentais criativos em cultura digital - parte 1. Brasília: PNUD, 2014a. Disponível em: <https://www.academia.edu/8532302/Arranjos_Experimentais_Criativos_em_Cultura_Digital_-_Parte_1>. 
+
+FONSECA, F. S.; FLEISCHMAN, L. Arranjos experimentais criativos em cultura digital - parte 2. Brasília: PNUD, 2014b. Disponível em: <https://www.academia.edu/8532331/Arranjos_Experimentais_Criativos_em_Cultura_Digital_-_Parte_2>. 
+
+FONSECA, F. S.; FLEISCHMAN, L. Arranjos experimentais criativos em cultura digital - parte 3. Brasília: PNUD, 2014c. Disponível em: <https://www.academia.edu/15173403/Arranjos_Experimentais_Criativos_em_Cultura_Digital_III_Estratégias>.
+
+==Referências bibliográficas iniciais do Projeto==
+
+AGAMBEN, G. A comunidade que vem. Lisboa: Editorial Presença, 1993.
+
+AKRICH, Madeleine. From communities of Practice to Epistemic Communities: Health Mobilizations on the Internet. Engaging Science, Technology, and Society. n.15 (2), 2010.
+
+ALBAGLI, Sarita; MACIEL, Maria Lucia. Informação, conhecimento e democracia no Capitalismo Cognitivo. In:  COCCO, G.; ALBAGLI, S. (Org.) Revolução 2.0 e a crise do capitalismo global. Rio de Janeiro: Garamond, 2012. p. 40-58.
+
+BOYLE, James. The second enclosure movement and the construction of the public domain, 2010. Disponível em: http://scholarship.law.duke.edu/cgi/viewcontent.cgi?article=1273&context=lcp  Acesso em 09/07/2016.
+
+BONNEY, R. BALLARD, H. , JORDAN, R. et al. Public participation in scientific research: defining the field and assessing its potential for informal science education. A CAISE Inquiry Group Report, Washington D.C., Centre for Advancement of Informal Science, 2009. 
+
+CALLON, M & RABEHARISOA, V. Research “in the wild” and the shaping of new social identities. Technology in Society, n.25, pp. 193–204, 2003.
+
+CIUDADANÌA 2.0, MEDIALAB PRADO. Laboratorios ciudadanos: espacios para la innovación ciudadana. 2014. Disponível em http://ciudadania20.org/labsciudadanos/#uno. Acesso em 12/07/2016.
+
+DELEUZE, Gilles. Post-Scriptum sobre Sociedade do Controle In: Conversações. São Paulo: Ed. 34, 2007.
+
+DELEUZE, Gilles; GUATTARI, Félix. Mil Platôs: capitalismo e esquizofrenia. Tradução Peter Pál Pelbart e Janice Caiafa, v.5. São Paulo: Ed. 34, 2005.
+
+DELFANTI, A. (2013). Biohackers: the politics of open science. London: Pluto Press. 
+
+FOUCAULT, Michel. Resumo dos cursos do Collège de France 1970-1982. Rio de Janeiro:
+Jorge Zahar, 1997.
+
+GALLOWAY, Alexander. Protocol: How control exists after decentralization, MIT Press, Cam. Mass, 2004.
+
+HARAWAY, Donna. Saberes Localizados: a questão da ciência para o feminismo e o privilégio da perspectiva parcial. Cadernos Pago, n.5, pp.7-41, 1995.
+
+HARDT, M.; NEGRI, A.  Commonwealth. Cambridge, Massachussetts: Belknap Harvard, 2009.
+
+KAPCZYNSKI, Amy. Access to knowledge: a conceptual genealogy. In. KRIKORIAN, Gaëlle and KAPCZYNSKI, Amy (eds.). Access to knowledge in the age of intellectual property. Zone Books/MIT Press. 2010.
+
+KELTY, Christopher. Two Bits: The Cultural Significance of Software, Duke University Press, 2008. 
+
+LAFUENTE, Antonio; ESTALELLA, Adolfo. Modos de ciência: pública, abierta y común. In: ALBAGLI, S.; MACIEL, Maria Lucia; ABDO, Alexandre Hannud. (Org.). Open Sciences, open issues. 1ed.Rio de Janeiro: , 2015, v. 1, p. 121-142. Disponivel em: http://http/livroaberto.ibict.br/handle/1/1061 Acesso em 10/07/2017.
+
+LAFUENTE, Antonio; ANDONI, A.; RODRIGUES, Joaquim. Todos Sábios! Madrid: Ediciones Cátedra, 2013. 
+
+LAFUENTE, Antonio; ANDONI, Alonso. Ciencia expandida, naturaleza común y saber profano. Bernal: Univ. Nacional de Quilmes Editorial, 2011. 
+
+__________________. "Amateur Versus Professionals Politics, Citizenship and Science," International Journal of Technoethics (IJT) 1 (2010): 2, doi:10.4018/jte.2010040105 Acesso em 08/04/2012.
+
+LAFUENTE, Antonio. Laboratorio Sin Muros: inteligencia colectiva y comunidades de afectados, 2008. Disponível em: http://hdl.handle.net/10261/2899 Acesso em 14/07/2016.
+
+__________________. Laboratorio del procomún: nuevos equilibrios, otros patrimonios, 2008a. Disponível em: http://hdl.handle.net/10261/2853  Acesso em 14/07/2016
+
+LATOUR, Bruno. Reassembling the Social: An Introduction to Actor-Network-Theory. New
+York: Oxford University Press Inc., 2005.
+
+__________________. Which protocol for the new collective experiments? In: SCHMIDGEN, H.; GEIMER,P; DIERIG,S. (eds.) Kultur im Experiment. Berlim: Kadmos Verlad, 2004, pp.17-36. 
+
+__________________. Jamais Fomos Modernos. São Paulo: Ed.34, 1998. 
+
+__________________. On technical mediation - philosophy, sociology, genealogy. Common Knowledge, Fall, V.3, N.2, 1994.
+
+__________________. The Impact of Science Studies on Political Philosophy. Science, Technology, & Human Values, Vol. 16, No. 1 (Winter, 1991), pp. 3-19. 
+
+LAVAL, C; DARDOT, P. Comun: ensayo sobre la revolucion en el siglo XXI, GEDISA, 2015.
+
+LAZARATTO, Mauricio. Sujeição e Servidão no capitalismo contemporâneo. Cadernos de Subjetividade, PUC-SP, 2010.
+
+MOULIER-BOUTANG, Y.. Riqueza, propiedade, libertad y rent em el “capitalismo cognitivo”. 2001. Disponível em: <http://multitudes.samizdat.net/article319.html>. Acesso em: 10 de janeiro de 2007. 
+
+MUMFORD, Lewis.“Authoritarian and Democratic Technics”. Technology and Culture 5: 1 – 8, 1964.
+
+OSTROM, E.; HESS, C. (2007). A framework for analyzing the knowledge commons. In: Hess, C.; Ostrom, E. Understanding knowledge as a commons. Cambridge: MIT Press. 
+
+PARRA, H. Z. M.. Abertura e controle na governamentalidade algorítmica. Ciência e Cultura, v. 68, p. 39-42, 2016. Disponivel em: http://cienciaecultura.bvs.br/scielo.php?script=sci_arttext&pid=S0009-67252016000100013&lng=pt&nrm=iso&tlng=pt , Acesso em 07/07/2016.
+
+PARRA, H. Z. M.. Citizen science: modes of participation and informational activism. In: ALBAGLI, S.; MACIEL, Maria Lucia; ABDO, Alexandre Hannud. (Org.). Open Sciences, open issues. 1ed.Rio de Janeiro: , 2015, v. 1, p. 121-142. http://http/livroaberto.ibict.br/handle/1/1061
+
+PARRA, H. Z. M. .Educação Expandida e Ciência Amadora: primeiros escritos. In: Cláudio Benito Oliveira Ferraz, Flaviana Gasparotti Nunes. (Org.). Imagens, Geografias e Educação: intenções, dispersões e articulações. 1ed.Dourados: Ed.UFGD, 2013, v. , p. 79-102.
+
+ROUVROY, Antoinette. “Le droit à la protection de la vie privée comme droit à un avenir non pré-occupé, et comme condition de survenance du commun. (Draft / Version provisoire)” Entretiens à propos du droit à la protection de la vie privée (à paraître). Ed. Claire Lobet-Maris, Nathalie Grandjean, Perrine Vanmeerbeek. Paris: FYP éditions, 2014. Disponível em: http://works.bepress.com/cgi/viewcontent.cgi?article=1065&context=antoinette_rouvroy Acesso em 07/07/2016.
+
+SODERBERG, J. Hacking capitalism: the free and open source software movement. Nova York/Londres: Routledge, 2008. 
+
+STENGERS, Isabelle. An ecology of practices. Cultural Studies Review, vol.11, n.1, march, pp.183-196, 2005.
+
+STILGOE, Jack; IRWIN, Alan and JONES, Kevin (2006), The Received Wisdom: opening up expert advice. (Demos) http://www.demos.co.uk/files/receivedwisdom.pdf?1240939425 
+
+WINNER, L. Do artifacts have politics? In: The whale and the reactor: a search for limits in an age of high technology. Chicago, University of Chicago Press, p.19-39, 1986.
+
+
+==Novas leituras realizadas==
+
+AKRICH, Madeleine. From communities of Practice to Epistemic Communities: Health Mobilizations on the Internet. Sociological Research Online, SAGE Publications (UK and US), 2010, 15 (2), 17 p. <10.5153/sro.2152>. <hal-00517657>.
+
+BELLACASA, Maria Puig de la. Matters of care in technoscience: Assembling neglected things. Social Studies of Science, 41(1) 85–106. DOI: 10.1177/0306312710380301
+
+BRUNO, Fernanda. Objetos técnicos sem pudor: gambiarra e tecnicidade. Revista Pós-Eco, v.20, n.1, 2017.
+
+COMBES, Muriel. Simondon. Individu et collectivité. Pour une philosophie du transindividuel.
+
+COMITE INVISIVEL. Aos Amigos. Ed. N-1. 2016.
+
+COMITE INVISIVEL (TIQQUN). Hipótese Cibernética.
+
+BOULLIER, Dominique. Cosmopolitical composition of distributed architectures. First Monday, Volume 21, Number 12 - 5 December 2016. http://firstmonday.org/ojs/index.php/fm/article/view/7128/5662 doi: http://dx.doi.org/10.5210/fm.v21i12.7128
+
+CORSÍN Jiménez, Alberto & ESTALELLA, Adolfo. Ethnography: a prototype.Ethnos, online first, DOI: 10.1080/00141844.2015.1133688. Special Issue, Obstruction and Intervention, edited by Rane Willerslev, Lotte Meinert and George Marcus, 2016.
+
+ESTALELLA, Adolfo; ROCHA, Jara; LAFUENTE, Antonio. Laboratorios de procomún: experimentación, recursividad y activismo. Revista Teknokultura, (2013), Vol. 10 Núm. 1: 21-48.
+
+FEENBERG, A., 1994. The technocracy thesis revisited: On the critique of power. Available at: http://philpapers.org/rec/FEETTT [Accessed December 5, 2014].
+
+FOUCAULT, M. A verdade e as formas jurídicas (Conferencia I). Rio de Janeiro, NAU Edutora, 2002, 160p.
+
+FOUCAULT, M. Em Defesa da Sociedade. Curso College de France (1975-76). Aula 7 de janeiro de 1976 e 17 DE MARCO DE 1976.
+
+GALDON, Gemma. ¿Soberanía tecnológica? Democracia, datos y gobernanza en la era digital. http://lab.cccb.org/es/soberania-tecnologica-democracia-datos-y-gobernanza-en-la-era-digital/ Acesso em 29/05/2017.
+
+GUATTARI, Felix. Líneas de fuga: por outro mundo de posibles. Buenos Aires: Editorial Cactus, 2013.
+
+HARAWAY, Donna. Manifesto Ciborgue. Belo Horizonte: Autêntica, 2010.
+
+LAFUENTE, Antonio. Los cuatro entornos del procomun. 200X.
+
+LATOUR, Bruno. La tecnologia es la sociedad hecha para que dure. IN. M. DOMÈNECH y F.J.TIRADO
+(comps.) Sociología simétrica. Ensayos sobre ciencia, tecnología y sociedad (Barcelona, Gedisa Editorial, 1998. Disponível: http://www.bruno-latour.fr/node/263 
+
+LAW, John. ‘Networks, Relations, Cyborgs: on the Social Study of Technology’, published by the Centre for Science Studies, Lancaster University, Lancaster LA1 4YN, UK, at http://www.comp.lancs.ac.uk/sociology/papers/Law-Networks-Relations-Cyborgs.pdf
+
+MARRES, Noortje. Why political ontology must be experimentalized: On eco-show homes as devices of participation. Social Studies of Science 2013 43: 417 originally published online 9 April 2013
+DOI: 10.1177/0306312712475255 . Disponível em: http://sss.sagepub.com/content/43/3/417 
+
+NEGRI, Antonio. O Comum como modo de produção. Caderno de Leituras, n.52, 2017.
+
+RODRIGUEZ, Pablo Esteban. Espetáculo do Dividual: Tecnologias do eu e vigilância distribuída nas redes sociais. Revista Eco-Pós. v.18, n.2, Dossie Tecnopolíticas e Vigilância. p.57-68, 2015. https://revistas.ufrj.br/index.php/eco_pos/article/view/2680 Acesso em 29/05/2017.
+
+ROUVROY, A. & BERNS, T. Governamentalidade algorítmica e perspectivas de emancipação: o díspar como condição de individuação pela relação? Revista Eco-Pós. v.18, n.2, Dossie Tecnopolíticas e Vigilância. p.36-56, 2015.
+
+SMITH, Adrian, and Andrew Stirling (2018). “Innovation, Sustainability and
+Democracy: An Analysis of Grassroots Contributions,” Journal of Self-Governance and
+Management Economics 6(1): 64–97.
+
+STENGERS, Isabelle. “Another science is possible!”. A plea for slow science
+
+ZUBOFF, Shoshana. The Secrets of Surveillance Capitalism. http://www.faz.net/aktuell/feuilleton/debatten/the-digital-debate/shoshana-zuboff-secrets-of-surveillance-capitalism-14103616.html
+
+==Referencias bibliográficas pra pesquisar==
+
+*Sociologia da Tecnologia e Relações Socio-Técnicas
+
+AKRICH, M., 1992. The de-scription of technical objects. In W. E. Bijker & J. Law, eds. Shaping Technology / Building Society: Studies in Sociotechnical Change. Cambridge, Mass.: MIT Press.
+
+EPSTEIN, S. (1995). The Construction of Lay Expertise: AIDS activism and the forging of credibility in the reform of clinical trials. Science, Technology and Human Values, 20(4), 408-437.
+
+OLIVER, J., Savičić, G. & Vasiliev, D., The Critical Engineering Manifesto. 2011. Available at: http://criticalengineering.org/ [Accessed December 5, 2014].
+
+WINNER, L. Technological Euphoria and Contemporary Citizenship
+
+
+
+*Laboratorios Ciudadanos
+
+Laboratorios ciudadanos e innovación abierta en los sistemas CTS del siglo XXI. Una mirada desde Iberoamérica. http://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1850-00132013000200007&lng=en&nrm=iso&tlng=es 
+
+*STS, Ontologia Política:
+
+Dossie: http://journals.sagepub.com/toc/sssb/43/3
+
+Bennett J (2010) Vibrant Matter: A Political Ecology of Things. Durham, NC: Duke University
+Press.
+
+Harman G (2009) Prince of Networks: Bruno Latour and Metaphysics. Melbourne, VIC, Austra-
+lia: Re.press.
+
+Hawkins G (2011) Packaging water: Plastic bottles as market and public devices. Economy and
+Society 40(4): 534–552.
+
+Jasanoff S (2010) A new climate for society. Theory, Culture & Society 27(2-3): 233–253.
+
+Jimenez A (in press) The prototype: More than many and less than one. In: Jimenez A (ed.) Intro-
+duction to Prototyping.
+
+Kelty C (2005) Geeks, internets and recursive publics. Cultural Anthropology 20(2): 185–214.
+
+Marres N (2012a) Material Participation: Technology, the Environment and Everyday Publics.
+Basingstoke: Palgrave Macmillan.
+
+Marres N (2012b) The experiment in living. In:Lury C and Wakeford N (eds) Inventive Methods:
+The Happening of the Social. London: Routledge. 76–95.
+
+PAPADOPOULOS D (2010) Alter-ontologies: Towards a constituent politics in technoscience. Social
+Studies of Science 41(2): 177–201.
+
+Suchman L (2005) Agencies in technology design: Feminist reconfigurations. Available at: http://
+www.lancs.ac.uk/fass/sociology/papers/suchman-agenciestechnodesign.pdf (accessed 10 August
+2012).
+
+Verbeek P (2011) Moralizing Technology: Understanding and Designing the Morality of Things.
+Chicago, IL: The University of Chicago Press.
+
+Woolgar S and Lezaun J (2013) The wrong bin bag: A turn to ontology in science and technology
+studies? Social Studies of Science 43(3): 321–340. http://journals.sagepub.com/doi/full/10.1177/0306312713488820
+
+
+
+*Design, Tecnologias Sociais e Labs
+
+Prototyping prototyping. Kelty, Christopher; Corsín Jiménez, Alberto; Marcus, George. Anthropological Research on the Contemporary. 2010. http://digital.csic.es/bitstream/10261/142681/1/prototyping%20prototyping%20arce_episode2.pdf 
+
+ASARO, P. M. (2000). “Transforming Society by Transforming Technology: The Science and Politics of Participatory Design,” Accounting Management and
+Information Technology 10: 257–290. http://peterasaro.org/writing/Asaro%20PD.pdf
+
+CLARKE, A. (Ed.). Design Anthropology. Object culturein the 21st Century. Wien: Springer-Verlag, 2011.
+
+DiSalvo, C., 2014. Critical Making as Materializing the Politics of Design. The Information Society, 30(2), pp.96–105. Available at: http://dx.doi.org/10.1080/01972243.2014.875770 [Accessed December 5, 2014].
+
+MARRES, N., 2012. Material Participation: Technology, the Environment and Everyday Publics, Available at: http://books.google.co.il/books/about/Material_Participation_Technology_the_En.html?id=Xjg4uPiahA4C&pgis=1 [Accessed December 5, 2014].
+
+MARRES, N., 2013. Why political ontology must be experimentalized: On eco-show homes as devices of participation. Social Studies of Science, 43(3), pp.417–443. Available at: http://sss.sagepub.com.libproxy1.nus.edu.sg/content/43/3/417.abstract [Accessed December 5, 2014].
+
+PAULOS, E., Manifesto of Open Disruption and Participation by Eric Paulos. 2009. Available at: http://www.paulos.net/papers/2009/manifesto2009.html [Accessed December 16, 2014].
+
+SANGÜESA, R. La tecnocultura y su democratizacion: ruido, limites y oportunidades de los Labs.(DOSSIER). Revista Iberoamericana de Ciencia, Tecnologia y Sociedad, v. 23, n. 8, p. 259, 2013. http://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1850-00132013000200015&lng=en&nrm=iso&tlng=es 
+
+WYLIE, S., KIRK, J., DOSEMAGEN, S., and RATTO, M. (2014). Institutions for Civic Technoscience: How Critical Making is Transforming Environmental Research. The Information Society, Special issue: Critical Making as Research Program. 30(2),116-126.
+
+HUNT, J. ‘Prototyping the social: temporality and speculative futures at the intersection of design and culture’, in Clarke, A. J. (Ed.). Design Anthropology Object culture in the 21st Century. Viena: Springer-Verlag, 2011, pp. 33-44.
+
+MANZINI, E. Design para a inovação social e sustentabilidade: comunidades criativas, organizações colaborativas e novas redes projetuais. (Design for social innovation and sustainability: creative communities, collaborative organizations and new project webs.) Rio de Janeiro: E-Papers, 2008.
+
+RATTO, M., 2011. Critical Making: Conceptual and Material Studies in Technology and Social Life. The Information Society, 27(4), pp.252–260. Available at: http://dx.doi.org/10.1080/01972243.2011.583819 [Accessed December 5, 2014].
+
+RATTO, M. & Boler, M. eds., 2014. DIY Citizenship: Critical Making and Social Media, Cambridge, MA, USA: MIT Press.
+
+RATTO, M. & Ree, R., 2012. Materializing information: 3D printing and social change. First Monday, 17(7). Available at: http://firstmonday.org/ojs/index.php/fm/article/view/3968/3273 [Accessed December 17, 2013].
+
+RATTO, M., Wylie, S.A. & Jalbert, K., 2014. Introduction to the Special Forum on Critical Making as Research Program. The Information Society, 30(2), pp.85–95. Available at: http://dx.doi.org/10.1080/01972243.2014.875767 [Accessed December 5, 2014].
+
+
+*Sobre etnografia e pesquisa-ação-inovação:
+
+LURY, Celia, and Nina Wakeford. 2012. «Introduction: a Perpetual Inventory». En
+Inventive Methods: The Happening of the Social, edited by Celia Lury and Nina
+Wakeford, 1-24. London: Routledge.
+
+Marcus, George E. 2012. «The Legacies of Writing Culture and the Near Future of
+Ethnographic Form: a Sketch». Cultural Anthropology 27 (3): 427–445.
+doi:10.1111/j.1548-1360.2012.01152.x.
+
+
+*Sobre o Comum
+
+Managing the Commons
+
+Mapping the Commons
+
+Andrew Pickering: CYBERNETICS AND THE MANGLE: ASHBY, BEER AND PASK
+
+==Bibliografia Temática organizada==
+
+
+===Cibernética: ideologia, episteme e política===
+
+
+BRETON, Phillipe. História da Informática, São Paulo: Unesp, 1994.
+
+BRETON, Phillipe. L'Utopie de la Communication. Paris: La Decouverte, 1995.
+
+HAYLES, Katherine. How we became Posthuman: virtual bodies in cybernetics, Literature and Informatics. Chicago/Londres, Univ.Chicago Press, 1999.
+
+HEIMS, Steve Joshua. The Cybernetics Group, 1946-1953. Contructing a Social Science for Postwar America, Cambridge, Massachusets, MIT Press, 1991.
+
+KELLNER, Douglas & BEST, Steve. Kelly's Complexity Theory: The Politics and Ideology of Self-Organizing Systems - http://www.uta.edu/huma/illuminations/best7.htm
+
+LAFONTAINE, Celine. O Império Cibernético. Lisboa: Inst.Piaget, 2004.
+
+NEUMANN, John von & Morgenstern, Oskar. THeory of Games and Economic Behavior. New York, John Wiley & Sons, 1964.
+
+PFOHL, Stephen. O Delírio Cibernético de Norbert Wiener. - http://members.fortunecity.com/cibercultura/vol1/bpfohl.html
+
+SANTOS, Laymert G. Limites e Rupturas na Esfera da Informação. In: Politizar as Novas Tecnologias. São Paulo: Ed.34, 2003.
+
+SHANNON, Claude & WEAVER, Warren. The Mathematical Theory of Communication. Urbana, Univ.of Illinois Press, 1949.
+
+TURING, Alan. Os computadores e a inteligencia.
+
+WIENER, Norbert. Cibernética e Sociedade.
+
+WIENER, Norbert. Cibernética ou Controle e Comunicação em animais e máquinas. Cambridge, MIT Press, 1961.
+
+WIENER, Norbert. O Homem e a Máquina. O Conceito de Informação na ciencia contemporanea. Coloquio de Royaumont, Paris. 1965
+
+WEISER, Mark. On ubiquitous computing. For more see http://www.ubiq.com/weiser/
+
+WEISER, Mark. "The Computer for the Twenty-First Century," Scientific American, pp. 94-10, September 1991, online at http://www.ubiq.com/hypertext/weiser/SciAmDraft3.html 
+
+
+'''Outros''':
+
+NEGROPONTE, Nicholas. A vida digital. São Paulo: Cia das Letras, 1995. 
+
+KIM, Joon Ho. Cibernética, ciborgues e ciberespaço: notas sobre as origens da cibernética e sua reinvenção cultural. Horizontes Antropológicos, Porto Alegre, ano 10, n. 21, p. 199-219, jan./jun. 2004.
+
+KURZWEIL, Ray. Reinventig humanity: The future of human-machine intelligence. 2006. Disponível em: <http://www.kurzweilai.net/articles/art0635.html?printable=1>. Acesso em: 13 de março de 2006.
+
+KURZWEIL, Ray; Meyer, Chris. Understanding the accelerating rate of change. Originally published 2006. Disponível em: <http://www.kurzweilai.net/articles/art0563.html?printable=1>. Acesso em: 13 de março de 2006. 
+
+Richard Barbrook e Andy Cameron. A Ideologia Californiana. http://hp.pimentalab.net/biblio/Richard-Barbrook-Andy-Cameron-Ideologia-Californiada.pdf , publicado em 1998.
+
+KELLY, Kevin. Cap. Adira à Colméia: o poder da descentralizaçao. In: Novas Regras para uma Nova Economia. Ed.Objetiva, 1999. (1° ed. em inglês 1999). Este livro do K.Kelly, em inglês, segue sendo atualizado na forma de um blog: http://www.kk.org/newrules/blog/ A versão em inglês também está disponível aqui: http://www.kk.org/newrules/contents.php
+
+MATTELARD, Armand. Sociedade do Conhecimento e Controle da Informação e da Comunicação. Conferência proferida na sessão de aberta do V Encontro Latino de Economia Política da Informação, Comunicação e Cultura, realizado em Salvador, Bahia, Brasil, de 9 a 11 de novembro de 2005. Disponivel: http://hp.pimentalab.net/biblio/Armand-Mattelart-Sociedade-Conhecimento.pdf
+
+GIBSON, Willian. Neuromancer. São Paulo: Conrad, 2010.
+
+TIQQUN. A Hipotese Cibernética
+
+WINN, Joss. Reading The Cybernetic Hypothesis – http://josswinn.org/2010/07/06/reading-the-cybernetic-hypothesis
+
+
+
+'''Videos:'''
+
+Adam Curtis: All Wached over by Machines of Loving Grace: https://en.wikipedia.org/wiki/All_Watched_Over_by_Machines_of_Loving_Grace_%28TV_series%29
+
+Agamben sur Tiqqun - vidéo Dailymotion: http://www.dailymotion.com/video/x929gp
+
+
+
+===Tecnologias e Linguagens Visuais, Comunicação sensível e Teoria dos Media===
+
+
+AGAMBEN, Giorgio. O cinema de Guy Débord. 2007. Disponível em: <http://intermidias.blogspot.com/2007/07/o-cinema-de-guy-debord-de-giorgio.html>. Acesso em: 11 de julho de 2007. Texto original: Le cinéma de Guy Debord. In: AgambeN, Giorgio. Image et mémoire. Paris: Hoëbeke, 1998. p. 65-76.
+
+ALMEIDA, Milton José de. Cinema: arte da memória. Campinas: Autores Associados, 1999.
+
+_____ . Imagens e sons: a nova cultura oral. São Paulo: Cortez, 1994.
+
+_____ . O teatro da memória de Giulio Camillo. Campinas: Ateliê Editorial; Editora UNICAMP, 2005.
+
+ALPERS, Svetlana. Interpretation without representation, or, the viewing of “Las Meninas”. Representations, Oakland, v. 1, n. 1, p. 30-42, 1983.
+
+ANDERS, Günther. Die Antiquiertheit des Menschen. (I) Über die Seele im Zeitalter der zweiten industriellen Revolution. 7 Aufl. Munique: Beck, 1994.
+
+_____ . Die Antiquiertheit des Menschen. (II) Über die Zerstörung des Lebens im Zeitalter der dritten industriellen Revolution. 4 Aufl. Munique: Beck, 1995. 
+
+BAITELLO Jr., Norval. A Era da iconologia. São Paulo: Hacker Editores, 2005. Barbosa, Denis Borges. Uma introdução à propriedade intelectual. 2008. Disponível em: <http://denisbarbosa.addr.com/livre.htm>. Acesso em: 11 de dezembro de 2008. 
+
+BARTHES, Roland. O óbvio e o obtuso. Rio de Janeiro: Nova Fronteira, 1984.
+
+_____ . A câmara clara. Rio de Janeiro: Nova Fronteira, 1984a.
+
+BELTING, Hans. Image, medium, body: A new approach to iconology. Critical Inquiry, Chicago, v. 31, n. 2, p. 302-319, 2005. Disponível também em: <http://peterasaro.org/courses/MSI/Belting_Image_Medium_Body.pdf>. Acesso em: 26 de setembro de 2006.
+
+_____ . Pour une anthropologie des images. Paris: Gallimard, 2004. 
+
+BOSI, Alfredo. Fenomenologia do olhar. In: NOVAES, Adauto (Org.). O olhar. São Paulo: Companhia das Letras, 1988. p. 65-87. 
+
+BREDEKAMP, Horst. Stratégies visuelles de Thomas Hobbes: Le Léviathan, archétype de l'état moderne. Illustrations des oeuvres et portraits. Traduit de l'allemand par Denise Modigliani. Paris: Éditions de la Maison des Sciences de L'Homme, 2003.
+
+BUCK-MORSS, Susan. Envisioning capital: Political economy on display. In: COOKE, Lynne; WOLLEN, Peter. Visual display, culture beyond appearances. New York: The New Press, 1998. p. 111-141. 
+
+COUCHOT, Edmond. La technologie dans l'art: de la photographie à la réalité virtuelle. Nimes: Éditions Jacqueline Chambon, 1998.
+
+COUCHOT, Edmond. Da representação à simulação: evolução das técnicas e das artes de figuração. In: PARENTE, André (Org.). Imagem máquina. São Paulo: Editora 34, 1993, p. 37-47.
+
+CRARY, Jonathan. Suspensions of perceptions: Attention, spectacle and modern culture. Cambridge: MIT Press, 2001.
+
+COELHO, Teixeira. O autor, ainda. Revista Imagens, Campinas, n. 3, p. 69-73, dez. 1994.
+
+CRUZ, Maria Teresa. A estética da recepção e a crítica da razão impura. Revista de Comunicação e Linguagens, Lisboa, n. 3, p. 57-67, jun. 1986.
+
+DEBRAY, Régis. Transmettre. Paris: Odile Jacob, 1997.
+
+DELEUZE, Gilles. O ato de criação. Tradução José Marcos Macedo. Folha de S. Paulo, São Paulo, 27 jun. 1999. Caderno Mais! p. 4-5. 
+
+DUNCUM, Paul. Visual culture isn´t just visual: Multiliteracy, multimodality and meaning. Studies in Art Education: A Journal of Issues and Research in Art Education, Reston, v. 45, n. 3, p. 252-264, 2004.
+
+DOMINGUES, Diana (Org.). A arte no século XXI. São Paulo: Ed. UNESP, 1997.
+
+DUBOIS, Philippe. O ato fotográfico. Campinas: Papirus, 1994.
+
+_____ . A linha geral: as máquinas de imagens. Cadernos de Antropologia e Imagem, Rio de Janeiro, n. 9, p. 65-85, 1999. 
+
+EFLAND, Arthur D. The entwined nature of the aesthetic: A discourse on visual culture. Studies in Art education: A Journal of Issues and Research in Art Education, Reston, v. 45, n. 3, p. 234-251, 2004.
+
+FLUSSER, Vilém. Filosofia da caixa preta: ensaios para uma futura filosofia da fotografia. Rio de Janeiro: Relume Dumará, 2002. 
+
+HANSEN, Mark. New philosophy for new media. Cambridge: MIT Press, 2006. 
+
+HILLIS, Ken. Tecnologias da Realidade Virtual: Elementos para uma Geografia da Visão (sobre perceção, relacao corpo-tecnologia, analise de ficção científica) - http://members.fortunecity.com/cibercultura/vol1/hillis.html
+
+JAMESON, Frederic. Espaço e imagem: teorias do pós-moderno e outros ensaios. Rio de Janeiro: Editora UFRJ, 2004. 
+
+GINSBURG, Carlo. Mitos, emblemas, sinais: morfologia e história. São Paulo: Cia das Letras, 1990.
+
+GOODY, Jack. The domestication of the savage mind. Cambridge: Cambridge University Press, 1977.
+
+GUATTARI, Felix. Caosmose: um novo paradigma estético. São Paulo: Ed. 34, 2000.
+
+GUATTARI, Félix; ROLNIK, Suely. Micropolítica: cartografias do desejo. Petrópolis: Vozes, 2005.
+
+HILLMAN, James. Paranóia. Petrópolis: Vozes, 1994.
+
+LARROSA, Jorge. Pedagogia profana: danças, piruetas e mascaradas. Belo Horizonte: Ed. Autêntica, 1999.
+
+KAMPER, Dietmar. Imanência dos media e corporeidade transcendental. Oito postos de observação para um futuro medial. Tradução Ciro Marcondes Filho. 2003. Disponível em <http://www.eca.usp.br/nucleos/filocom/traducao8.html>. Acesso em: 13 de março de 2006.
+
+_____ . O medial - o virtual - o telemático. O espírito de volta a uma corporeidade transcendental. Tradução Ciro Marcondes Filho. Texto original publicado em: FASSLER, Manfred; HALBACH, Wulf R. (Org.). Cyberspace. Gemeinschaften, Virtuelle Kolonien, Öffentlichkeiten. Munique: Wilhelm Fink, 1994. p. 229-237. Disponível em: <http://www.eca.usp.br/nucleos/filocom/traducao7.html>. Acesso em: 13 de março de 2006.
+
+KERCKHOVE, Derrick. Brainframes. Mente, tecnologia, mercato. Bologna: Baskerville, 1993.
+
+_____ . The skin of culture. Toronto: Somerville Press, 1995.
+
+MACDOUGALL, David. Significado e Ser. In: Barbosa, Andréa & Cunha, Edgar & Hikiji, Rose (orgs.). Imagem-Conhecimento. Antropologia, Cinema e outros diálogos. Campinas: Papirus, 2009.
+ 
+MACHADO, Arlindo. Arte e mídia. Rio de Janeiro: Jorge Zahar, 2007a.
+
+_____ . A fotografia como expressão do conceito. Revista Studium, n. 2, 2000. Disponível em: <www.studium.iar.unicamp.br/dois/1.htm>. Acesso em: 21 de janeiro de 2005.
+
+_____ . O quarto iconoclasmo e outros ensaios hereges. Rio de Janeiro: Ed. Rios Ambiciosos, 2001.
+
+_____ . O sujeito na tela: modos de enunciação no cinema e no ciberespaço. São Paulo: Paulus, 2007. 
+
+MANOVICH, Lev. Avant-garde as software. 1999. Disponível em: <http://www.manovich.net/docs/avantgarde_as_software.doc>. Acesso em: 12 de janeiro de 2005.
+
+_____ . Data visualisation as new abstraction and anti-sublime. 2002. Disponível em: <http://www.manovich.net/DOCS/data_art_2.doc>. Acesso em: 12 de janeiro de 2005.
+
+_____ . The language of new media. Cambridge: MIT Press, 2001.
+
+_____ . The labor of perception. 1995. Disponível em: <www.manovich.net/TEXT/labor.html>. Acesso em: 15 de janeiro de 2005. 
+
+MCLUHAN, Marshall; FIORI, Quentin. Os meios são as massagens. Rio de Janeiro: Record, 1969.
+
+_____ . Os meios de comunicação como extensões do homem. São Paulo: Cultrix, 2005. Primeira edição 1964. 
+
+
+MEAD, Margaret. L´anthropologie visuelle dans une discipline verbale. In: FRANCE, Claudine de (Org.). Pour une anthropologie visuelle. Paris: Mouton, 1979. p. 13-20. (Cahiers de L´Homme, 19).
+
+MERLEAU-PONTY, Maurice. O olho e o espírito, de Mauss a Claude Lévi-Strauss. In: Os pensadores. São Paulo: Abril Cultural, 1975. p. 383-396.
+
+_____ . Phenomenologie de la perception. Paris: Editions Gallimard, 1945.
+
+
+MIRANDA, Carlos Eduardo Albuquerque. Uma educação do olho: as imagens na sociedade urbana, industrial e de mercado. Cadernos CEDES, Campinas, v. 21, n. 54, p. 28-40, 2001.
+
+_____ . A educação da face: o cinema e as expressões das paixões. 2000. Tese (Doutorado) - Faculdade de Educação, Universidade Estadual de Campinas, Campinas, 2000. 
+
+PLAZA, Júlio. Info x Foto: grafias. Revista Imagens, Campinas, n. 3, p. 50-55, 1994.
+
+RAMOS, Fernão Pessoa. Falacias e deslumbre face a imagem digital. Revista Imagens, Campinas, p. 28-33, 1994. 
+
+ROLNIK, Suely. Geopolítica da cafetinagem. 2007. Disponível em: <http://transform.eipcp.net/transversal/1106/rolnik/pt>. Acesso em: 20 de julho de 2007.
+
+_____ . Memória do corpo contamina museu. 2007a. Disponível em: <http://transform.eipcp.net/transversal/0507/rolnik/pt>. Acesso em: 20 de julho de 2007.
+
+SAMAIN, Etienne. Alguns passos em direção a Gregory Bateson. GHREBH: Revista de Comunicação, Cultura e Teoria da Mídia, n. 5, 2004. Disponível em <www.cisc.org.br/ghrebh/artigos/05etiennesamain022004.htm>. Acesso em: 29 de julho de 2004.
+
+_____ . Entre a arte, a ciência e o delírio: a fotografia médica francesa na segunda metade do século XIX. Boletim do Centro de Memória UNICAMP, Campinas, v. 5, n. 10, p. 11-32, jul./dez. 1993.
+
+_____ . Oralidade, escrita, visualidade. Meios e modos de construção dos indivíduos e das sociedades humanas. In: Sociedade Brasileira de Psicanálise de São Paulo (Org.). Perturbador mundo novo: história, psicanálise e sociedade contemporânea - 1492-1900-1992. Coordenação Luis Carlos Uchôa Junqueira Filho. São Paulo: Escuta, 1994. p. 289-301.
+
+_____ . Retorno à câmara clara: Roland Barthes e a antropologia visual. In: SAMAIN, Etienne (Org.). O fotográfico. São Paulo: Hucitec, 1998. p. 121-134.
+
+SAMAIN, Etienne; MENDONÇA, João Martinho de. Entre a escrita e a imagem. Diálogos com Roberto Cardoso de Oliveira. Revista de Antropologia, São Paulo, v. 43, n. 1, p. 186-236, 2000. Santaella, Lúcia. A imagem pré, fotográfica e pós. Revista Imagens, Campinas, p. 34-40, 1994. 
+
+SOUGEZ, Marie-Loup. História da fotografia. Lisboa: Dinalivro, 2001.
+
+SOUZA, Gilda de Mello. A idéia e o figurado. São Paulo: Ed. 34; Duas Cidades, 2005.
+
+TAGG, John. The burden of representation. London: Comunication and Culture, 1998. 
+
+WANDES, Bruce. Art of the digital age. New York: Thames & Hudson, 2006.
